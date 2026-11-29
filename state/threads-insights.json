@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T10:56:01.186Z",
+  "updated_at": "2026-11-29T11:04:06.551Z",
   "username": "we_yapp",
   "followers_count": 39,
-  "median_views": 39.5,
+  "median_views": 29.5,
   "followers": [
     {
       "date": "2026-10-10",
@@ -203,9 +203,73 @@
     {
       "date": "2026-11-28",
       "count": 39
+    },
+    {
+      "date": "2026-11-29",
+      "count": 39
     }
   ],
   "posts": [
+    {
+      "id": "17900342733655028",
+      "queue_id": "2026-11-29-1230",
+      "type": "poll",
+      "at": "2026-11-29T09:30:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgUdT_KFou-",
+      "title": "Друг отправил I'm running late. Что случилось?",
+      "views": 11,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 0.4
+    },
+    {
+      "id": "18125156011987948",
+      "queue_id": "2026-11-29-1030",
+      "type": "post",
+      "at": "2026-11-29T07:30:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgUPjyTlsfo",
+      "title": "Перед выездом из гостиницы прилетело сообщение о задержке ре",
+      "views": 67,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 2.3
+    },
+    {
+      "id": "17941652658128033",
+      "queue_id": "2026-11-28-1930",
+      "type": "thread",
+      "at": "2026-11-28T16:30:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgSonQhkX52",
+      "title": "Пять реплик про багаж и поездки",
+      "views": 18,
+      "likes": 0,
+      "replies": 5,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 0.6
+    },
+    {
+      "id": "18351922663254254",
+      "queue_id": "2026-11-28-1700",
+      "type": "post",
+      "at": "2026-11-28T14:00:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgSXgAim6G3",
+      "title": "Какую английскую фразу ты первым делом вспоминаешь в поездке",
+      "views": 25,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 0.8
+    },
     {
       "id": "18122595569582210",
       "queue_id": "2026-11-28-1230",
@@ -213,67 +277,7 @@
       "at": "2026-11-28T09:30:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgR4hpqEfRd",
       "title": "Сосед говорит I'll catch up with you later. Что он обещает?",
-      "views": 5,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 0.1
-    },
-    {
-      "id": "18130924187301931",
-      "queue_id": "2026-11-28-1030",
-      "type": "post",
-      "at": "2026-11-28T07:30:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DgRqyEckd5h",
-      "title": "Ты приехал в гостиницу задолго до заселения.",
-      "views": 27,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 0.7
-    },
-    {
-      "id": "17921249370541876",
-      "queue_id": "2026-11-27-2000",
-      "type": "thread",
-      "at": "2026-11-27T17:00:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DgQHPqblYfS",
-      "title": "Пять коротких ответов на приглашение",
-      "views": 28,
-      "likes": 0,
-      "replies": 5,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 0.7
-    },
-    {
-      "id": "18032784263874598",
-      "queue_id": "2026-11-27-1730",
-      "type": "post",
-      "at": "2026-11-27T14:30:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DgP2Eu3FQR8",
-      "title": "Какую английскую фразу хочется забрать из сериала в обычную ",
-      "views": 35,
-      "likes": 1,
-      "replies": 2,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 0.9
-    },
-    {
-      "id": "18138350839710198",
-      "queue_id": "2026-11-27-1255",
-      "type": "poll",
-      "at": "2026-11-27T09:55:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DgPWugGFVjQ",
-      "title": "У кассы говорят You're all set. Что дальше?",
-      "views": 12,
+      "views": 10,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -282,19 +286,79 @@
       "outlier": 0.3
     },
     {
+      "id": "18130924187301931",
+      "queue_id": "2026-11-28-1030",
+      "type": "post",
+      "at": "2026-11-28T07:30:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgRqyEckd5h",
+      "title": "Ты приехал в гостиницу задолго до заселения.",
+      "views": 30,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 1
+    },
+    {
+      "id": "17921249370541876",
+      "queue_id": "2026-11-27-2000",
+      "type": "thread",
+      "at": "2026-11-27T17:00:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgQHPqblYfS",
+      "title": "Пять коротких ответов на приглашение",
+      "views": 31,
+      "likes": 0,
+      "replies": 5,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 1.1
+    },
+    {
+      "id": "18032784263874598",
+      "queue_id": "2026-11-27-1730",
+      "type": "post",
+      "at": "2026-11-27T14:30:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgP2Eu3FQR8",
+      "title": "Какую английскую фразу хочется забрать из сериала в обычную ",
+      "views": 38,
+      "likes": 1,
+      "replies": 2,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 1.3
+    },
+    {
+      "id": "18138350839710198",
+      "queue_id": "2026-11-27-1255",
+      "type": "poll",
+      "at": "2026-11-27T09:55:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgPWugGFVjQ",
+      "title": "У кассы говорят You're all set. Что дальше?",
+      "views": 14,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 0.5
+    },
+    {
       "id": "17913625227593112",
       "queue_id": "2026-11-27-1100",
       "type": "post",
       "at": "2026-11-27T08:00:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgPJcnDFQ_t",
       "title": "В кафе нашёл нужный стол, но для компании не хватает стула. ",
-      "views": 9,
+      "views": 12,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.2
+      "outlier": 0.4
     },
     {
       "id": "18113540261248130",
@@ -303,13 +367,13 @@
       "at": "2026-11-26T17:00:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgNibtIiaKc",
       "title": "Пять фраз, когда не расслышал человека",
-      "views": 29,
+      "views": 31,
       "likes": 0,
       "replies": 5,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.7
+      "outlier": 1.1
     },
     {
       "id": "18155451601473746",
@@ -318,13 +382,13 @@
       "at": "2026-11-26T14:30:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgNRQGHG4vS",
       "title": "Есть слово, которое ты понимаешь на слух, но сам никогда не ",
-      "views": 28,
+      "views": 29,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.7
+      "outlier": 1
     },
     {
       "id": "17958180066296652",
@@ -333,13 +397,13 @@
       "at": "2026-11-26T09:55:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgMx7vyofwv",
       "title": "Would you mind moving over? Что просят сделать?",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.1
+      "outlier": 0.2
     },
     {
       "id": "18034856072681229",
@@ -348,13 +412,13 @@
       "at": "2026-11-26T08:00:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgMkpEvlolV",
       "title": "За столиком в кафе пустой стул. Прежде чем сесть, спрашиваеш",
-      "views": 49,
+      "views": 50,
       "likes": 1,
-      "replies": 2,
+      "replies": 3,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.2
+      "outlier": 1.7
     },
     {
       "id": "18104140412646181",
@@ -363,13 +427,13 @@
       "at": "2026-11-25T17:10:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgK-563m73k",
       "title": "Поддержать друга по-английски",
-      "views": 91,
+      "views": 92,
       "likes": 1,
       "replies": 6,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 2.3
+      "outlier": 3.1
     },
     {
       "id": "18576603451077108",
@@ -378,13 +442,13 @@
       "at": "2026-11-25T14:31:01+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgKsrhCjnRy",
       "title": "Семейное произношение",
-      "views": 67,
+      "views": 68,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.7
+      "outlier": 2.3
     },
     {
       "id": "18654142912014756",
@@ -393,13 +457,13 @@
       "at": "2026-11-25T09:51:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgKMrFXkaVq",
       "title": "Опрос play it by ear",
-      "views": 14,
+      "views": 15,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.4
+      "outlier": 0.5
     },
     {
       "id": "18214611010370180",
@@ -414,7 +478,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.5
+      "outlier": 0.6
     },
     {
       "id": "18131158627862272",
@@ -423,13 +487,13 @@
       "at": "2026-11-24T16:58:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgIYnzEFPJu",
       "title": "Бытовые диалоги для A2",
-      "views": 130,
+      "views": 132,
       "likes": 0,
       "replies": 6,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 3.3
+      "outlier": 4.5
     },
     {
       "id": "18119831590821221",
@@ -444,7 +508,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 2.2
+      "outlier": 2.9
     },
     {
       "id": "17872112316662393",
@@ -459,7 +523,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.5
+      "outlier": 0.6
     },
     {
       "id": "18111970085579179",
@@ -474,7 +538,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1
+      "outlier": 1.4
     },
     {
       "id": "18133812370816146",
@@ -489,7 +553,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.5
+      "outlier": 0.7
     },
     {
       "id": "17972016990195108",
@@ -504,7 +568,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.3
+      "outlier": 0.4
     },
     {
       "id": "17913851514591884",
@@ -513,13 +577,13 @@
       "at": "2026-11-23T09:46:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgFCZJllZ4Q",
       "title": "Опрос my treat",
-      "views": 87,
+      "views": 88,
       "likes": 3,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 2.2
+      "outlier": 3
     },
     {
       "id": "18135496402839252",
@@ -534,7 +598,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.5
+      "outlier": 0.7
     },
     {
       "id": "18122576494769567",
@@ -549,7 +613,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.8
+      "outlier": 2.4
     },
     {
       "id": "18087026363709370",
@@ -564,7 +628,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.8
+      "outlier": 1
     },
     {
       "id": "18028377380932898",
@@ -579,7 +643,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.4
+      "outlier": 0.5
     },
     {
       "id": "18128085298913449",
@@ -594,7 +658,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.5
+      "outlier": 0.7
     },
     {
       "id": "17990570937024329",
@@ -609,7 +673,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.1
+      "outlier": 1.5
     },
     {
       "id": "17995441983104672",
@@ -624,7 +688,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.5
+      "outlier": 0.7
     },
     {
       "id": "18135494071802035",
@@ -639,7 +703,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.4
+      "outlier": 0.5
     },
     {
       "id": "17905271664387223",
@@ -654,7 +718,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.4
+      "outlier": 1.8
     },
     {
       "id": "18184731580431904",
@@ -669,7 +733,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.1
+      "outlier": 1.5
     },
     {
       "id": "17914178178595035",
@@ -684,7 +748,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.4
+      "outlier": 1.9
     },
     {
       "id": "18069463127529083",
@@ -699,7 +763,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.4
+      "outlier": 0.5
     },
     {
       "id": "18091514324291374",
@@ -714,7 +778,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.7
+      "outlier": 0.9
     },
     {
       "id": "18095096279236303",
@@ -729,7 +793,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 4.6
+      "outlier": 6.2
     },
     {
       "id": "18352018582282677",
@@ -744,7 +808,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.6
+      "outlier": 2.1
     },
     {
       "id": "18039955832895385",
@@ -759,7 +823,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 2.1
+      "outlier": 2.8
     },
     {
       "id": "18134558629692229",
@@ -774,7 +838,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.4
+      "outlier": 0.6
     },
     {
       "id": "18161185063512214",
@@ -789,7 +853,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.5
+      "outlier": 0.7
     },
     {
       "id": "18118967825109573",
@@ -804,7 +868,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 2.9
+      "outlier": 3.8
     },
     {
       "id": "17956202685336649",
@@ -819,7 +883,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.8
+      "outlier": 1.1
     },
     {
       "id": "18145164580716403",
@@ -834,7 +898,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.3
+      "outlier": 0.4
     },
     {
       "id": "17996770857059438",
@@ -849,7 +913,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.4
+      "outlier": 1.8
     },
     {
       "id": "18074905823590327",
@@ -864,7 +928,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.7
+      "outlier": 0.9
     },
     {
       "id": "18119460674031881",
@@ -879,7 +943,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.3
+      "outlier": 0.4
     },
     {
       "id": "18056948501811806",
@@ -894,67 +958,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.1
-    },
-    {
-      "id": "18182910808451545",
-      "queue_id": "2026-11-13-2000",
-      "type": "thread",
-      "at": "2026-11-13T17:00:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DfsEG-3FPOm",
-      "title": "Канадский сленг (тред)",
-      "views": 268,
-      "likes": 1,
-      "replies": 8,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 6.8
-    },
-    {
-      "id": "18131414555510475",
-      "queue_id": "2026-11-13-1730",
-      "type": "post",
-      "at": "2026-11-13T14:30:01+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DfrzAchlCe9",
-      "title": "Слово без объяснения",
-      "views": 72,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 1.8
-    },
-    {
-      "id": "18125323390821846",
-      "queue_id": "2026-11-13-1250",
-      "type": "poll",
-      "at": "2026-11-13T09:50:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DfrS5synNFc",
-      "title": "Опрос hit the hay",
-      "views": 52,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 1.3
-    },
-    {
-      "id": "17995325637025405",
-      "queue_id": "2026-11-13-1100",
-      "type": "post",
-      "at": "2026-11-13T08:00:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DfrGU7jHEUD",
-      "title": "Тьфу-тьфу-тьфу",
-      "views": 38,
-      "likes": 1,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 1
+      "outlier": 1.5
     }
   ]
 }
