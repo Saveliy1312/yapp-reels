@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-29T11:04:06.551Z",
+  "updated_at": "2026-11-30T12:25:23.204Z",
   "username": "we_yapp",
   "followers_count": 39,
-  "median_views": 29.5,
+  "median_views": 30,
   "followers": [
     {
       "date": "2026-10-10",
@@ -207,9 +207,73 @@
     {
       "date": "2026-11-29",
       "count": 39
+    },
+    {
+      "date": "2026-11-30",
+      "count": 39
     }
   ],
   "posts": [
+    {
+      "id": "18123064490092227",
+      "queue_id": "2026-11-30-1255",
+      "type": "poll",
+      "at": "2026-11-30T09:55:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgXFGRuHOCT",
+      "title": "В чате коллега пишет Keep me posted. Чего он ждёт?",
+      "views": 5,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 0.2
+    },
+    {
+      "id": "17944192248388075",
+      "queue_id": "2026-11-30-1100",
+      "type": "post",
+      "at": "2026-11-30T08:00:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgW4ArrEZgs",
+      "title": "На созвоне у всех серьёзные лица, но у тебя пропал звук.",
+      "views": 3,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 0.1
+    },
+    {
+      "id": "17880934491573796",
+      "queue_id": "2026-11-29-1930",
+      "type": "thread",
+      "at": "2026-11-29T16:30:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgVNa3kIGuo",
+      "title": "Пять реплик, когда планы поменялись",
+      "views": 54,
+      "likes": 0,
+      "replies": 5,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 1.8
+    },
+    {
+      "id": "18104174648391971",
+      "queue_id": "2026-11-29-1700",
+      "type": "post",
+      "at": "2026-11-29T14:00:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgU8U_Pm_5U",
+      "title": "Какое объявление в аэропорту ты узнаёшь по первым двум слова",
+      "views": 16,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 0.5
+    },
     {
       "id": "17900342733655028",
       "queue_id": "2026-11-29-1230",
@@ -217,7 +281,7 @@
       "at": "2026-11-29T09:30:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgUdT_KFou-",
       "title": "Друг отправил I'm running late. Что случилось?",
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -232,13 +296,13 @@
       "at": "2026-11-29T07:30:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgUPjyTlsfo",
       "title": "Перед выездом из гостиницы прилетело сообщение о задержке ре",
-      "views": 67,
+      "views": 72,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 2.3
+      "outlier": 2.4
     },
     {
       "id": "17941652658128033",
@@ -247,13 +311,13 @@
       "at": "2026-11-28T16:30:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgSonQhkX52",
       "title": "Пять реплик про багаж и поездки",
-      "views": 18,
+      "views": 21,
       "likes": 0,
       "replies": 5,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.6
+      "outlier": 0.7
     },
     {
       "id": "18351922663254254",
@@ -262,13 +326,13 @@
       "at": "2026-11-28T14:00:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgSXgAim6G3",
       "title": "Какую английскую фразу ты первым делом вспоминаешь в поездке",
-      "views": 25,
+      "views": 27,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.8
+      "outlier": 0.9
     },
     {
       "id": "18122595569582210",
@@ -307,7 +371,7 @@
       "at": "2026-11-27T17:00:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgQHPqblYfS",
       "title": "Пять коротких ответов на приглашение",
-      "views": 31,
+      "views": 32,
       "likes": 0,
       "replies": 5,
       "reposts": 0,
@@ -322,7 +386,7 @@
       "at": "2026-11-27T14:30:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgP2Eu3FQR8",
       "title": "Какую английскую фразу хочется забрать из сериала в обычную ",
-      "views": 38,
+      "views": 39,
       "likes": 1,
       "replies": 2,
       "reposts": 0,
@@ -373,7 +437,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.1
+      "outlier": 1
     },
     {
       "id": "18155451601473746",
@@ -493,7 +557,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 4.5
+      "outlier": 4.4
     },
     {
       "id": "18119831590821221",
@@ -504,7 +568,7 @@
       "title": "Фильм с неожиданным названием",
       "views": 86,
       "likes": 0,
-      "replies": 3,
+      "replies": 2,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
@@ -577,7 +641,7 @@
       "at": "2026-11-23T09:46:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgFCZJllZ4Q",
       "title": "Опрос my treat",
-      "views": 88,
+      "views": 89,
       "likes": 3,
       "replies": 1,
       "reposts": 0,
@@ -613,7 +677,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 2.4
+      "outlier": 2.3
     },
     {
       "id": "18087026363709370",
@@ -667,7 +731,7 @@
       "at": "2026-11-21T16:33:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgAnfpMm3yW",
       "title": "Пять реплик для кофейни",
-      "views": 45,
+      "views": 46,
       "likes": 0,
       "replies": 6,
       "reposts": 0,
@@ -748,7 +812,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.9
+      "outlier": 1.8
     },
     {
       "id": "18069463127529083",
@@ -787,13 +851,13 @@
       "at": "2026-11-19T17:07:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/Df7htfPkUEu",
       "title": "На выходные в Новой Зеландии",
-      "views": 182,
+      "views": 183,
       "likes": 0,
       "replies": 7,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 6.2
+      "outlier": 6.1
     },
     {
       "id": "18352018582282677",
@@ -883,7 +947,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.1
+      "outlier": 1
     },
     {
       "id": "18145164580716403",
@@ -899,66 +963,6 @@
       "quotes": 0,
       "shares": 0,
       "outlier": 0.4
-    },
-    {
-      "id": "17996770857059438",
-      "queue_id": "2026-11-14-1930",
-      "type": "thread",
-      "at": "2026-11-14T16:30:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DfuleFSEQvb",
-      "title": "Как сказать нет (тред)",
-      "views": 54,
-      "likes": 0,
-      "replies": 6,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 1.8
-    },
-    {
-      "id": "18074905823590327",
-      "queue_id": "2026-11-14-1700",
-      "type": "post",
-      "at": "2026-11-14T14:00:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DfuUevVkTeU",
-      "title": "Первая фраза в поездку",
-      "views": 27,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 0.9
-    },
-    {
-      "id": "18119460674031881",
-      "queue_id": "2026-11-14-1225",
-      "type": "poll",
-      "at": "2026-11-14T09:25:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/Dft084VFuTA",
-      "title": "Опрос bless your heart",
-      "views": 12,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 0.4
-    },
-    {
-      "id": "18056948501811806",
-      "queue_id": "2026-11-14-1030",
-      "type": "post",
-      "at": "2026-11-14T07:30:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DftnqI_ESu3",
-      "title": "Слово дня toasty",
-      "views": 45,
-      "likes": 1,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 1.5
     }
   ]
 }
