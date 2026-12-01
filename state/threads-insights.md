@@ -1,26 +1,32 @@
 # Статистика Threads @we_yapp
 
-Обновлено 30.11, 15:25 МСК. Подписчиков: 39. Медиана просмотров (посты старше 48 ч): 30.
+Обновлено 01.12, 22:58 МСК. Подписчиков: 39. Медиана просмотров (посты старше 48 ч): 29.5.
 «x медианы» - во сколько раз пост обошёл обычный пост. * - вышел меньше 48 ч назад, ещё набирает.
 Тип: post - текст, poll - опрос, thread - тред с продолжением (цифры только по первому посту).
 
 | Вышел (МСК) | Тип | Просмотры | x медианы | Лайки | Ответы | Репосты | Цитаты | Поделились | Пост |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 30.11, 12:55* | poll | 5 | 0.2 | 0 | 1 | 0 | 0 | 0 | [В чате коллега пишет Keep me posted. Чего он ждёт?](https://www.threads.com/@we_yapp/post/DgXFGRuHOCT) |
-| 30.11, 11:00* | post | 3 | 0.1 | 0 | 0 | 0 | 0 | 0 | [На созвоне у всех серьёзные лица, но у тебя пропал звук.](https://www.threads.com/@we_yapp/post/DgW4ArrEZgs) |
-| 29.11, 19:30* | thread | 54 | 1.8 | 0 | 5 | 0 | 0 | 0 | [Пять реплик, когда планы поменялись](https://www.threads.com/@we_yapp/post/DgVNa3kIGuo) |
-| 29.11, 17:00* | post | 16 | 0.5 | 0 | 0 | 0 | 0 | 0 | [Какое объявление в аэропорту ты узнаёшь по первым двум слова](https://www.threads.com/@we_yapp/post/DgU8U_Pm_5U) |
-| 29.11, 12:30* | poll | 12 | 0.4 | 0 | 1 | 0 | 0 | 0 | [Друг отправил I'm running late. Что случилось?](https://www.threads.com/@we_yapp/post/DgUdT_KFou-) |
-| 29.11, 10:30* | post | 72 | 2.4 | 0 | 0 | 0 | 0 | 0 | [Перед выездом из гостиницы прилетело сообщение о задержке ре](https://www.threads.com/@we_yapp/post/DgUPjyTlsfo) |
-| 28.11, 19:30* | thread | 21 | 0.7 | 0 | 5 | 0 | 0 | 0 | [Пять реплик про багаж и поездки](https://www.threads.com/@we_yapp/post/DgSonQhkX52) |
-| 28.11, 17:00* | post | 27 | 0.9 | 0 | 0 | 0 | 0 | 0 | [Какую английскую фразу ты первым делом вспоминаешь в поездке](https://www.threads.com/@we_yapp/post/DgSXgAim6G3) |
-| 28.11, 12:30 | poll | 10 | 0.3 | 0 | 1 | 0 | 0 | 0 | [Сосед говорит I'll catch up with you later. Что он обещает?](https://www.threads.com/@we_yapp/post/DgR4hpqEfRd) |
+| 01.12, 20:00* | thread | 15 | 0.5 | 0 | 5 | 0 | 0 | 0 | [Пять фраз, чтобы вернуть разговор к теме](https://www.threads.com/@we_yapp/post/DgaacP3EVe5) |
+| 01.12, 17:30* | post | 16 | 0.5 | 0 | 0 | 0 | 0 | 0 | [Когда сложнее говорить по-английски, в начале встречи или ко](https://www.threads.com/@we_yapp/post/DgaJN80lDsj) |
+| 01.12, 12:55* | poll | 17 | 0.6 | 0 | 2 | 0 | 0 | 0 | [Коллега пишет I'm tied up until three. Что он имеет в виду?](https://www.threads.com/@we_yapp/post/DgZp4W8HDGu) |
+| 01.12, 11:00* | post | 9 | 0.3 | 0 | 0 | 0 | 0 | 0 | [Ты в середине созвона, а в дверь уже звонят.](https://www.threads.com/@we_yapp/post/DgZcxVWnDHC) |
+| 30.11, 20:00* | thread | 40 | 1.4 | 0 | 5 | 0 | 0 | 0 | [Пять реплик для созвона, на котором барахлит связь](https://www.threads.com/@we_yapp/post/DgX1pDSFLXP) |
+| 30.11, 17:30* | post | 29 | 1 | 1 | 3 | 0 | 0 | 0 | [Какую фразу на английском ты чаще всего говоришь по работе?](https://www.threads.com/@we_yapp/post/DgXkcesnNsD) |
+| 30.11, 12:55* | poll | 8 | 0.3 | 0 | 1 | 0 | 0 | 0 | [В чате коллега пишет Keep me posted. Чего он ждёт?](https://www.threads.com/@we_yapp/post/DgXFGRuHOCT) |
+| 30.11, 11:00* | post | 4 | 0.1 | 0 | 0 | 0 | 0 | 0 | [На созвоне у всех серьёзные лица, но у тебя пропал звук.](https://www.threads.com/@we_yapp/post/DgW4ArrEZgs) |
+| 29.11, 19:30 | thread | 59 | 2 | 0 | 5 | 0 | 0 | 0 | [Пять реплик, когда планы поменялись](https://www.threads.com/@we_yapp/post/DgVNa3kIGuo) |
+| 29.11, 17:00 | post | 19 | 0.6 | 0 | 0 | 0 | 0 | 0 | [Какое объявление в аэропорту ты узнаёшь по первым двум слова](https://www.threads.com/@we_yapp/post/DgU8U_Pm_5U) |
+| 29.11, 12:30 | poll | 12 | 0.4 | 0 | 1 | 0 | 0 | 0 | [Друг отправил I'm running late. Что случилось?](https://www.threads.com/@we_yapp/post/DgUdT_KFou-) |
+| 29.11, 10:30 | post | 72 | 2.4 | 0 | 0 | 0 | 0 | 0 | [Перед выездом из гостиницы прилетело сообщение о задержке ре](https://www.threads.com/@we_yapp/post/DgUPjyTlsfo) |
+| 28.11, 19:30 | thread | 22 | 0.7 | 0 | 5 | 0 | 0 | 0 | [Пять реплик про багаж и поездки](https://www.threads.com/@we_yapp/post/DgSonQhkX52) |
+| 28.11, 17:00 | post | 28 | 0.9 | 0 | 0 | 0 | 0 | 0 | [Какую английскую фразу ты первым делом вспоминаешь в поездке](https://www.threads.com/@we_yapp/post/DgSXgAim6G3) |
+| 28.11, 12:30 | poll | 11 | 0.4 | 0 | 1 | 0 | 0 | 0 | [Сосед говорит I'll catch up with you later. Что он обещает?](https://www.threads.com/@we_yapp/post/DgR4hpqEfRd) |
 | 28.11, 10:30 | post | 30 | 1 | 0 | 0 | 0 | 0 | 0 | [Ты приехал в гостиницу задолго до заселения.](https://www.threads.com/@we_yapp/post/DgRqyEckd5h) |
 | 27.11, 20:00 | thread | 32 | 1.1 | 0 | 5 | 0 | 0 | 0 | [Пять коротких ответов на приглашение](https://www.threads.com/@we_yapp/post/DgQHPqblYfS) |
 | 27.11, 17:30 | post | 39 | 1.3 | 1 | 2 | 0 | 0 | 0 | [Какую английскую фразу хочется забрать из сериала в обычную ](https://www.threads.com/@we_yapp/post/DgP2Eu3FQR8) |
 | 27.11, 12:55 | poll | 14 | 0.5 | 0 | 1 | 0 | 0 | 0 | [У кассы говорят You're all set. Что дальше?](https://www.threads.com/@we_yapp/post/DgPWugGFVjQ) |
-| 27.11, 11:00 | post | 12 | 0.4 | 0 | 0 | 0 | 0 | 0 | [В кафе нашёл нужный стол, но для компании не хватает стула. ](https://www.threads.com/@we_yapp/post/DgPJcnDFQ_t) |
-| 26.11, 20:00 | thread | 31 | 1 | 0 | 5 | 0 | 0 | 0 | [Пять фраз, когда не расслышал человека](https://www.threads.com/@we_yapp/post/DgNibtIiaKc) |
+| 27.11, 11:00 | post | 14 | 0.5 | 0 | 0 | 0 | 0 | 0 | [В кафе нашёл нужный стол, но для компании не хватает стула. ](https://www.threads.com/@we_yapp/post/DgPJcnDFQ_t) |
+| 26.11, 20:00 | thread | 31 | 1.1 | 0 | 5 | 0 | 0 | 0 | [Пять фраз, когда не расслышал человека](https://www.threads.com/@we_yapp/post/DgNibtIiaKc) |
 | 26.11, 17:30 | post | 29 | 1 | 0 | 0 | 0 | 0 | 0 | [Есть слово, которое ты понимаешь на слух, но сам никогда не ](https://www.threads.com/@we_yapp/post/DgNRQGHG4vS) |
 | 26.11, 12:55 | poll | 6 | 0.2 | 0 | 1 | 0 | 0 | 0 | [Would you mind moving over? Что просят сделать?](https://www.threads.com/@we_yapp/post/DgMx7vyofwv) |
 | 26.11, 11:00 | post | 50 | 1.7 | 1 | 3 | 0 | 0 | 0 | [За столиком в кафе пустой стул. Прежде чем сесть, спрашиваеш](https://www.threads.com/@we_yapp/post/DgMkpEvlolV) |
@@ -28,31 +34,25 @@
 | 25.11, 17:31 | post | 68 | 2.3 | 0 | 0 | 0 | 0 | 0 | [Семейное произношение](https://www.threads.com/@we_yapp/post/DgKsrhCjnRy) |
 | 25.11, 12:51 | poll | 15 | 0.5 | 1 | 1 | 0 | 0 | 0 | [Опрос play it by ear](https://www.threads.com/@we_yapp/post/DgKMrFXkaVq) |
 | 25.11, 11:06 | post | 18 | 0.6 | 1 | 0 | 0 | 0 | 0 | [Потерять счёт времени](https://www.threads.com/@we_yapp/post/DgKAmXxFRFr) |
-| 24.11, 19:58 | thread | 132 | 4.4 | 0 | 6 | 0 | 0 | 0 | [Бытовые диалоги для A2](https://www.threads.com/@we_yapp/post/DgIYnzEFPJu) |
+| 24.11, 19:58 | thread | 132 | 4.5 | 0 | 6 | 0 | 0 | 0 | [Бытовые диалоги для A2](https://www.threads.com/@we_yapp/post/DgIYnzEFPJu) |
 | 24.11, 17:26 | post | 86 | 2.9 | 0 | 2 | 0 | 0 | 0 | [Фильм с неожиданным названием](https://www.threads.com/@we_yapp/post/DgIHS5cEfIU) |
 | 24.11, 12:58 | poll | 18 | 0.6 | 1 | 3 | 0 | 0 | 0 | [Опрос sleep on it](https://www.threads.com/@we_yapp/post/DgHosovlSr-) |
 | 24.11, 10:59 | post | 41 | 1.4 | 1 | 0 | 0 | 0 | 0 | [Забежать в гости](https://www.threads.com/@we_yapp/post/DgHbEuBlmhV) |
 | 23.11, 20:04 | thread | 20 | 0.7 | 0 | 6 | 0 | 0 | 0 | [Когда смысл слышно по голосу](https://www.threads.com/@we_yapp/post/DgF0oNdkfry) |
 | 23.11, 17:37 | post | 13 | 0.4 | 0 | 0 | 0 | 0 | 0 | [Первая игра без перевода](https://www.threads.com/@we_yapp/post/DgFjqTeEQhO) |
-| 23.11, 12:46 | poll | 89 | 3 | 3 | 1 | 0 | 0 | 0 | [Опрос my treat](https://www.threads.com/@we_yapp/post/DgFCZJllZ4Q) |
+| 23.11, 12:46 | poll | 92 | 3.1 | 4 | 1 | 0 | 0 | 0 | [Опрос my treat](https://www.threads.com/@we_yapp/post/DgFCZJllZ4Q) |
 | 23.11, 11:02 | post | 20 | 0.7 | 1 | 0 | 0 | 0 | 0 | [Передумать на полпути](https://www.threads.com/@we_yapp/post/DgE2eUPHAul) |
-| 22.11, 19:28 | thread | 70 | 2.3 | 0 | 6 | 0 | 0 | 0 | [Шотландские слова в диалогах](https://www.threads.com/@we_yapp/post/DgDLtREG84Y) |
+| 22.11, 19:28 | thread | 70 | 2.4 | 0 | 6 | 0 | 0 | 0 | [Шотландские слова в диалогах](https://www.threads.com/@we_yapp/post/DgDLtREG84Y) |
 | 22.11, 16:57 | post | 30 | 1 | 0 | 2 | 0 | 0 | 0 | [Слово любимого персонажа](https://www.threads.com/@we_yapp/post/DgC6gQ_Gw1f) |
 | 22.11, 12:30 | poll | 16 | 0.5 | 1 | 1 | 0 | 0 | 0 | [Опрос fair enough](https://www.threads.com/@we_yapp/post/DgCbxNXlrFu) |
 | 22.11, 10:28 | post | 21 | 0.7 | 1 | 0 | 0 | 0 | 0 | [Придержать дверь](https://www.threads.com/@we_yapp/post/DgCN3tykYGi) |
-| 21.11, 19:33 | thread | 46 | 1.5 | 0 | 6 | 0 | 0 | 0 | [Пять реплик для кофейни](https://www.threads.com/@we_yapp/post/DgAnfpMm3yW) |
+| 21.11, 19:33 | thread | 46 | 1.6 | 0 | 6 | 0 | 0 | 0 | [Пять реплик для кофейни](https://www.threads.com/@we_yapp/post/DgAnfpMm3yW) |
 | 21.11, 17:04 | post | 20 | 0.7 | 0 | 0 | 0 | 0 | 0 | [Слово из меню](https://www.threads.com/@we_yapp/post/DgAWTfkm-F4) |
 | 21.11, 12:27 | poll | 14 | 0.5 | 0 | 1 | 0 | 0 | 0 | [Опрос pitcher](https://www.threads.com/@we_yapp/post/Df_2vKfFR3Q) |
 | 21.11, 10:32 | post | 54 | 1.8 | 1 | 1 | 0 | 0 | 0 | [Забрать остатки домой](https://www.threads.com/@we_yapp/post/Df_peI2ldNq) |
 | 20.11, 19:56 | thread | 45 | 1.5 | 1 | 6 | 0 | 0 | 0 | [Кто кому приходится](https://www.threads.com/@we_yapp/post/Df-FO2mmvaz) |
-| 20.11, 17:28 | post | 55 | 1.8 | 1 | 0 | 0 | 0 | 0 | [Послышалось в песне](https://www.threads.com/@we_yapp/post/Df90W7MlpVx) |
+| 20.11, 17:28 | post | 55 | 1.9 | 1 | 0 | 0 | 0 | 0 | [Послышалось в песне](https://www.threads.com/@we_yapp/post/Df90W7MlpVx) |
 | 20.11, 12:54 | poll | 16 | 0.5 | 1 | 1 | 0 | 0 | 0 | [Опрос scoot over](https://www.threads.com/@we_yapp/post/Df9VB33FcZ3) |
-| 20.11, 10:57 | post | 27 | 0.9 | 0 | 0 | 0 | 0 | 0 | [Еле успеть на автобус](https://www.threads.com/@we_yapp/post/Df9Hi2MFXV3) |
-| 19.11, 20:07 | thread | 183 | 6.1 | 0 | 7 | 0 | 0 | 0 | [На выходные в Новой Зеландии](https://www.threads.com/@we_yapp/post/Df7htfPkUEu) |
+| 20.11, 10:57 | post | 28 | 0.9 | 1 | 0 | 0 | 0 | 0 | [Еле успеть на автобус](https://www.threads.com/@we_yapp/post/Df9Hi2MFXV3) |
+| 19.11, 20:07 | thread | 183 | 6.2 | 0 | 7 | 0 | 0 | 0 | [На выходные в Новой Зеландии](https://www.threads.com/@we_yapp/post/Df7htfPkUEu) |
 | 19.11, 17:33 | post | 62 | 2.1 | 0 | 0 | 0 | 0 | 0 | [Фраза из мультфильма](https://www.threads.com/@we_yapp/post/Df7QC5REcfT) |
-| 19.11, 12:48 | poll | 84 | 2.8 | 1 | 3 | 0 | 0 | 0 | [Опрос rain check](https://www.threads.com/@we_yapp/post/Df6vbe0G1Iq) |
-| 19.11, 11:04 | post | 17 | 0.6 | 0 | 0 | 0 | 0 | 0 | [Запасной будильник](https://www.threads.com/@we_yapp/post/Df6jkqKG60K) |
-| 15.11, 19:35 | thread | 20 | 0.7 | 0 | 6 | 0 | 0 | 0 | [Затянувшийся B1 (тред)](https://www.threads.com/@we_yapp/post/DfxK21AFGiH) |
-| 15.11, 17:05 | post | 113 | 3.8 | 0 | 0 | 0 | 0 | 0 | [Книга на английском](https://www.threads.com/@we_yapp/post/Dfw507FFRJR) |
-| 15.11, 12:30 | poll | 31 | 1 | 1 | 1 | 0 | 0 | 0 | [Опрос salty](https://www.threads.com/@we_yapp/post/DfwaV16FbmH) |
-| 15.11, 10:35 | post | 13 | 0.4 | 0 | 0 | 0 | 0 | 0 | [Pajama day](https://www.threads.com/@we_yapp/post/DfwNH3RFqa7) |

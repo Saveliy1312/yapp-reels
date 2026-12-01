@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T12:25:23.204Z",
+  "updated_at": "2026-12-01T19:58:01.707Z",
   "username": "we_yapp",
   "followers_count": 39,
-  "median_views": 30,
+  "median_views": 29.5,
   "followers": [
     {
       "date": "2026-10-10",
@@ -211,9 +211,103 @@
     {
       "date": "2026-11-30",
       "count": 39
+    },
+    {
+      "date": "2026-12-01",
+      "count": 39
     }
   ],
   "posts": [
+    {
+      "id": "18133998082765104",
+      "queue_id": "2026-12-01-2000",
+      "type": "thread",
+      "at": "2026-12-01T17:00:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgaacP3EVe5",
+      "title": "Пять фраз, чтобы вернуть разговор к теме",
+      "views": 15,
+      "likes": 0,
+      "replies": 5,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 0.5
+    },
+    {
+      "id": "18619900093070646",
+      "queue_id": "2026-12-01-1730",
+      "type": "post",
+      "at": "2026-12-01T14:30:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgaJN80lDsj",
+      "title": "Когда сложнее говорить по-английски, в начале встречи или ко",
+      "views": 16,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 0.5
+    },
+    {
+      "id": "18153704338481674",
+      "queue_id": "2026-12-01-1255",
+      "type": "poll",
+      "at": "2026-12-01T09:55:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgZp4W8HDGu",
+      "title": "Коллега пишет I'm tied up until three. Что он имеет в виду?",
+      "views": 17,
+      "likes": 0,
+      "replies": 2,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 0.6
+    },
+    {
+      "id": "18013948598779002",
+      "queue_id": "2026-12-01-1100",
+      "type": "post",
+      "at": "2026-12-01T08:00:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgZcxVWnDHC",
+      "title": "Ты в середине созвона, а в дверь уже звонят.",
+      "views": 9,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 0.3
+    },
+    {
+      "id": "18117941942144939",
+      "queue_id": "2026-11-30-2000",
+      "type": "thread",
+      "at": "2026-11-30T17:00:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgX1pDSFLXP",
+      "title": "Пять реплик для созвона, на котором барахлит связь",
+      "views": 40,
+      "likes": 0,
+      "replies": 5,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 1.4
+    },
+    {
+      "id": "18118499036024543",
+      "queue_id": "2026-11-30-1730",
+      "type": "post",
+      "at": "2026-11-30T14:30:00+0000",
+      "permalink": "https://www.threads.com/@we_yapp/post/DgXkcesnNsD",
+      "title": "Какую фразу на английском ты чаще всего говоришь по работе?",
+      "views": 29,
+      "likes": 1,
+      "replies": 3,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "outlier": 1
+    },
     {
       "id": "18123064490092227",
       "queue_id": "2026-11-30-1255",
@@ -221,13 +315,13 @@
       "at": "2026-11-30T09:55:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgXFGRuHOCT",
       "title": "В чате коллега пишет Keep me posted. Чего он ждёт?",
-      "views": 5,
+      "views": 8,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.2
+      "outlier": 0.3
     },
     {
       "id": "17944192248388075",
@@ -236,7 +330,7 @@
       "at": "2026-11-30T08:00:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgW4ArrEZgs",
       "title": "На созвоне у всех серьёзные лица, но у тебя пропал звук.",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -251,13 +345,13 @@
       "at": "2026-11-29T16:30:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgVNa3kIGuo",
       "title": "Пять реплик, когда планы поменялись",
-      "views": 54,
+      "views": 59,
       "likes": 0,
       "replies": 5,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.8
+      "outlier": 2
     },
     {
       "id": "18104174648391971",
@@ -266,13 +360,13 @@
       "at": "2026-11-29T14:00:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgU8U_Pm_5U",
       "title": "Какое объявление в аэропорту ты узнаёшь по первым двум слова",
-      "views": 16,
+      "views": 19,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.5
+      "outlier": 0.6
     },
     {
       "id": "17900342733655028",
@@ -311,7 +405,7 @@
       "at": "2026-11-28T16:30:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgSonQhkX52",
       "title": "Пять реплик про багаж и поездки",
-      "views": 21,
+      "views": 22,
       "likes": 0,
       "replies": 5,
       "reposts": 0,
@@ -326,7 +420,7 @@
       "at": "2026-11-28T14:00:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgSXgAim6G3",
       "title": "Какую английскую фразу ты первым делом вспоминаешь в поездке",
-      "views": 27,
+      "views": 28,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -341,13 +435,13 @@
       "at": "2026-11-28T09:30:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgR4hpqEfRd",
       "title": "Сосед говорит I'll catch up with you later. Что он обещает?",
-      "views": 10,
+      "views": 11,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.3
+      "outlier": 0.4
     },
     {
       "id": "18130924187301931",
@@ -416,13 +510,13 @@
       "at": "2026-11-27T08:00:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgPJcnDFQ_t",
       "title": "В кафе нашёл нужный стол, но для компании не хватает стула. ",
-      "views": 12,
+      "views": 14,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 0.4
+      "outlier": 0.5
     },
     {
       "id": "18113540261248130",
@@ -437,7 +531,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1
+      "outlier": 1.1
     },
     {
       "id": "18155451601473746",
@@ -557,7 +651,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 4.4
+      "outlier": 4.5
     },
     {
       "id": "18119831590821221",
@@ -641,13 +735,13 @@
       "at": "2026-11-23T09:46:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/DgFCZJllZ4Q",
       "title": "Опрос my treat",
-      "views": 89,
-      "likes": 3,
+      "views": 92,
+      "likes": 4,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 3
+      "outlier": 3.1
     },
     {
       "id": "18135496402839252",
@@ -677,7 +771,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 2.3
+      "outlier": 2.4
     },
     {
       "id": "18087026363709370",
@@ -737,7 +831,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.5
+      "outlier": 1.6
     },
     {
       "id": "17995441983104672",
@@ -812,7 +906,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 1.8
+      "outlier": 1.9
     },
     {
       "id": "18069463127529083",
@@ -836,8 +930,8 @@
       "at": "2026-11-20T07:57:00+0000",
       "permalink": "https://www.threads.com/@we_yapp/post/Df9Hi2MFXV3",
       "title": "Еле успеть на автобус",
-      "views": 27,
-      "likes": 0,
+      "views": 28,
+      "likes": 1,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
@@ -857,7 +951,7 @@
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "outlier": 6.1
+      "outlier": 6.2
     },
     {
       "id": "18352018582282677",
@@ -873,96 +967,6 @@
       "quotes": 0,
       "shares": 0,
       "outlier": 2.1
-    },
-    {
-      "id": "18039955832895385",
-      "queue_id": "2026-11-19-1248",
-      "type": "poll",
-      "at": "2026-11-19T09:48:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/Df6vbe0G1Iq",
-      "title": "Опрос rain check",
-      "views": 84,
-      "likes": 1,
-      "replies": 3,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 2.8
-    },
-    {
-      "id": "18134558629692229",
-      "queue_id": "2026-11-19-1104",
-      "type": "post",
-      "at": "2026-11-19T08:04:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/Df6jkqKG60K",
-      "title": "Запасной будильник",
-      "views": 17,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 0.6
-    },
-    {
-      "id": "18161185063512214",
-      "queue_id": "2026-11-15-1935",
-      "type": "thread",
-      "at": "2026-11-15T16:35:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DfxK21AFGiH",
-      "title": "Затянувшийся B1 (тред)",
-      "views": 20,
-      "likes": 0,
-      "replies": 6,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 0.7
-    },
-    {
-      "id": "18118967825109573",
-      "queue_id": "2026-11-15-1705",
-      "type": "post",
-      "at": "2026-11-15T14:05:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/Dfw507FFRJR",
-      "title": "Книга на английском",
-      "views": 113,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 3.8
-    },
-    {
-      "id": "17956202685336649",
-      "queue_id": "2026-11-15-1230",
-      "type": "poll",
-      "at": "2026-11-15T09:30:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DfwaV16FbmH",
-      "title": "Опрос salty",
-      "views": 31,
-      "likes": 1,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 1
-    },
-    {
-      "id": "18145164580716403",
-      "queue_id": "2026-11-15-1035",
-      "type": "post",
-      "at": "2026-11-15T07:35:00+0000",
-      "permalink": "https://www.threads.com/@we_yapp/post/DfwNH3RFqa7",
-      "title": "Pajama day",
-      "views": 13,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "outlier": 0.4
     }
   ]
 }
