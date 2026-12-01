@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30T12:24:21.889Z",
+  "updated_at": "2026-12-01T19:57:47.878Z",
   "username": "we_yapp",
-  "followers_count": 84,
+  "followers_count": 85,
   "median_views": {
-    "reel": 184,
+    "reel": 187,
     "carousel": 178,
     "post": null
   },
@@ -211,9 +211,33 @@
     {
       "date": "2026-11-30",
       "count": 84
+    },
+    {
+      "date": "2026-12-01",
+      "count": 85
     }
   ],
   "posts": [
+    {
+      "id": "18111222815204808",
+      "queue_id": "2026-12-01-0900",
+      "type": "reel",
+      "at": "2026-12-01T06:00:00+0000",
+      "permalink": "https://www.instagram.com/reel/DgZO-dINa2u/",
+      "title": "Ресепшен",
+      "views": 236,
+      "reach": 211,
+      "saved": 2,
+      "shares": 0,
+      "likes": 4,
+      "comments": 0,
+      "total_interactions": 6,
+      "ig_reels_avg_watch_time": 9020,
+      "ig_reels_video_view_total_time": 1885215,
+      "avg_watch_s": 9,
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 1.3
+    },
     {
       "id": "17949598653361532",
       "queue_id": "2026-11-30-0900",
@@ -221,17 +245,17 @@
       "at": "2026-11-30T06:00:00+0000",
       "permalink": "https://www.instagram.com/reel/DgWqOMhhKdP/",
       "title": "HR: Let’s continue in English",
-      "views": 160,
-      "reach": 150,
+      "views": 166,
+      "reach": 155,
       "saved": 0,
       "shares": 0,
-      "likes": 6,
+      "likes": 7,
       "comments": 0,
-      "total_interactions": 6,
-      "ig_reels_avg_watch_time": 5976,
-      "ig_reels_video_view_total_time": 896549,
-      "avg_watch_s": 6,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "total_interactions": 7,
+      "ig_reels_avg_watch_time": 5870,
+      "ig_reels_video_view_total_time": 915776,
+      "avg_watch_s": 5.9,
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -241,17 +265,17 @@
       "at": "2026-11-29T09:30:01+0000",
       "permalink": "https://www.instagram.com/reel/DgUdgdFpjCC/",
       "title": "Мама за дверью",
-      "views": 371,
-      "reach": 296,
+      "views": 373,
+      "reach": 298,
       "saved": 1,
       "shares": 0,
       "likes": 14,
       "comments": 0,
       "total_interactions": 15,
-      "ig_reels_avg_watch_time": 12831,
-      "ig_reels_video_view_total_time": 3798204,
+      "ig_reels_avg_watch_time": 12762,
+      "ig_reels_video_view_total_time": 3803283,
       "avg_watch_s": 12.8,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 2
     },
     {
@@ -261,17 +285,17 @@
       "at": "2026-11-28T08:15:00+0000",
       "permalink": "https://www.instagram.com/reel/DgRwIvJxLId/",
       "title": "Голосовое на английском, 14-й дубль",
-      "views": 167,
-      "reach": 141,
+      "views": 169,
+      "reach": 142,
       "saved": 0,
       "shares": 0,
       "likes": 5,
       "comments": 0,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 11173,
-      "ig_reels_video_view_total_time": 1553062,
-      "avg_watch_s": 11.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "ig_reels_avg_watch_time": 11031,
+      "ig_reels_video_view_total_time": 1555444,
+      "avg_watch_s": 11,
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -281,17 +305,17 @@
       "at": "2026-11-27T16:30:00+0000",
       "permalink": "https://www.instagram.com/reel/DgQDy7_ypBy/",
       "title": "GTA VI: Майами, 20:00",
-      "views": 229,
+      "views": 230,
       "reach": 199,
       "saved": 0,
       "shares": 0,
       "likes": 7,
       "comments": 0,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 6637,
-      "ig_reels_video_view_total_time": 1340755,
+      "ig_reels_avg_watch_time": 6607,
+      "ig_reels_video_view_total_time": 1341224,
       "avg_watch_s": 6.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.2
     },
     {
@@ -301,17 +325,17 @@
       "at": "2026-11-26T06:00:20+0000",
       "permalink": "https://www.instagram.com/reel/DgMW_I-p-EM/",
       "title": "GTA VI: Чит-коды",
-      "views": 203,
+      "views": 204,
       "reach": 173,
       "saved": 0,
       "shares": 0,
       "likes": 7,
       "comments": 0,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 11180,
-      "ig_reels_video_view_total_time": 1967834,
-      "avg_watch_s": 11.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "ig_reels_avg_watch_time": 11120,
+      "ig_reels_video_view_total_time": 1968316,
+      "avg_watch_s": 11.1,
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.1
     },
     {
@@ -321,17 +345,17 @@
       "at": "2026-11-25T08:00:00+0000",
       "permalink": "https://www.instagram.com/reel/DgJ_88khFDs/",
       "title": "Самое страшное слово в английском (повтор)",
-      "views": 255,
+      "views": 256,
       "reach": 165,
       "saved": 1,
       "shares": 0,
       "likes": 7,
       "comments": 0,
       "total_interactions": 8,
-      "ig_reels_avg_watch_time": 8737,
-      "ig_reels_video_view_total_time": 1450347,
+      "ig_reels_avg_watch_time": 8688,
+      "ig_reels_video_view_total_time": 1450900,
       "avg_watch_s": 8.7,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.4
     },
     {
@@ -341,17 +365,17 @@
       "at": "2026-11-24T16:00:01+0000",
       "permalink": "https://www.instagram.com/reel/DgIR-oxnOVv/",
       "title": "GTA VI: Потрачено",
-      "views": 207,
-      "reach": 191,
+      "views": 210,
+      "reach": 194,
       "saved": 2,
       "shares": 0,
       "likes": 11,
       "comments": 2,
       "total_interactions": 15,
-      "ig_reels_avg_watch_time": 6184,
-      "ig_reels_video_view_total_time": 1187361,
-      "avg_watch_s": 6.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "ig_reels_avg_watch_time": 6133,
+      "ig_reels_video_view_total_time": 1195973,
+      "avg_watch_s": 6.1,
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.1
     },
     {
@@ -361,17 +385,17 @@
       "at": "2026-11-23T07:15:01+0000",
       "permalink": "https://www.instagram.com/reel/DgExO4nmR9k/",
       "title": "Свидание с перемоткой",
-      "views": 204,
+      "views": 205,
       "reach": 167,
       "saved": 0,
       "shares": 0,
       "likes": 6,
       "comments": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 10042,
-      "ig_reels_video_view_total_time": 1747464,
+      "ig_reels_avg_watch_time": 9989,
+      "ig_reels_video_view_total_time": 1748154,
       "avg_watch_s": 10,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.1
     },
     {
@@ -381,17 +405,17 @@
       "at": "2026-11-20T14:00:01+0000",
       "permalink": "https://www.instagram.com/reel/Df9xMLtjOxC/",
       "title": "Окна в 20:00",
-      "views": 248,
+      "views": 249,
       "reach": 190,
       "saved": 0,
       "shares": 1,
       "likes": 10,
       "comments": 2,
       "total_interactions": 13,
-      "ig_reels_avg_watch_time": 4663,
-      "ig_reels_video_view_total_time": 913951,
-      "avg_watch_s": 4.7,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "ig_reels_avg_watch_time": 4643,
+      "ig_reels_video_view_total_time": 914813,
+      "avg_watch_s": 4.6,
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.3
     },
     {
@@ -411,7 +435,7 @@
       "ig_reels_avg_watch_time": 9503,
       "ig_reels_video_view_total_time": 1539636,
       "avg_watch_s": 9.5,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.1
     },
     {
@@ -431,8 +455,8 @@
       "ig_reels_avg_watch_time": 7903,
       "ig_reels_video_view_total_time": 3944063,
       "avg_watch_s": 7.9,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 3.6
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 3.5
     },
     {
       "id": "17954735781292362",
@@ -450,7 +474,7 @@
       "total_interactions": 11,
       "follows": 0,
       "profile_visits": 1,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -460,18 +484,18 @@
       "at": "2026-11-02T07:18:15+0000",
       "permalink": "https://www.instagram.com/reel/DfOwDSjiYb5/",
       "title": "норм или стрём: версия свидания с иностранцем",
-      "views": 886,
-      "reach": 668,
+      "views": 887,
+      "reach": 669,
       "saved": 0,
       "shares": 24,
       "likes": 19,
       "comments": 0,
       "total_interactions": 43,
-      "ig_reels_avg_watch_time": 10451,
-      "ig_reels_video_view_total_time": 7608981,
+      "ig_reels_avg_watch_time": 10465,
+      "ig_reels_video_view_total_time": 7629273,
       "avg_watch_s": 10.5,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 4.8
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 4.7
     },
     {
       "id": "18092128280242310",
@@ -480,18 +504,18 @@
       "at": "2026-11-01T09:34:42+0000",
       "permalink": "https://www.instagram.com/reel/DfMa4GwCH_o/",
       "title": "одно английское слово на всех и у каждого оно выглядит по-своему",
-      "views": 931,
-      "reach": 630,
+      "views": 932,
+      "reach": 631,
       "saved": 7,
-      "shares": 14,
+      "shares": 15,
       "likes": 31,
       "comments": 5,
-      "total_interactions": 60,
-      "ig_reels_avg_watch_time": 9193,
-      "ig_reels_video_view_total_time": 6334022,
+      "total_interactions": 61,
+      "ig_reels_avg_watch_time": 9191,
+      "ig_reels_video_view_total_time": 6342053,
       "avg_watch_s": 9.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 5.1
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 5
     },
     {
       "id": "18113397971181177",
@@ -510,8 +534,8 @@
       "ig_reels_avg_watch_time": 10580,
       "ig_reels_video_view_total_time": 6020386,
       "avg_watch_s": 10.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 4
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 3.9
     },
     {
       "id": "18106473578631589",
@@ -530,8 +554,8 @@
       "ig_reels_avg_watch_time": 10460,
       "ig_reels_video_view_total_time": 3284738,
       "avg_watch_s": 10.5,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 2.3
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 2.2
     },
     {
       "id": "18148819456493922",
@@ -540,18 +564,18 @@
       "at": "2026-10-29T05:56:41+0000",
       "permalink": "https://www.instagram.com/reel/DfETcf8iWkK/",
       "title": "464 дня кормила сову 🦉 А потом её просто спросили, как прошёл день.",
-      "views": 2068,
-      "reach": 1634,
+      "views": 2069,
+      "reach": 1637,
       "saved": 8,
       "shares": 27,
       "likes": 56,
       "comments": 5,
       "total_interactions": 101,
-      "ig_reels_avg_watch_time": 12568,
-      "ig_reels_video_view_total_time": 21844595,
+      "ig_reels_avg_watch_time": 12562,
+      "ig_reels_video_view_total_time": 21845668,
       "avg_watch_s": 12.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 11.2
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 11.1
     },
     {
       "id": "18128697568852586",
@@ -570,8 +594,8 @@
       "ig_reels_avg_watch_time": 10765,
       "ig_reels_video_view_total_time": 7535804,
       "avg_watch_s": 10.8,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 5.1
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 5
     },
     {
       "id": "18113683745127752",
@@ -590,8 +614,8 @@
       "ig_reels_avg_watch_time": 13214,
       "ig_reels_video_view_total_time": 22239751,
       "avg_watch_s": 13.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 12
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 11.8
     },
     {
       "id": "18107460023628632",
@@ -610,7 +634,7 @@
       "ig_reels_avg_watch_time": 8060,
       "ig_reels_video_view_total_time": 2095840,
       "avg_watch_s": 8.1,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 2
     },
     {
@@ -630,7 +654,7 @@
       "ig_reels_avg_watch_time": 6170,
       "ig_reels_video_view_total_time": 1234064,
       "avg_watch_s": 6.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.3
     },
     {
@@ -650,7 +674,7 @@
       "ig_reels_avg_watch_time": 9590,
       "ig_reels_video_view_total_time": 1688009,
       "avg_watch_s": 9.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.1
     },
     {
@@ -670,7 +694,7 @@
       "ig_reels_avg_watch_time": 10464,
       "ig_reels_video_view_total_time": 2113751,
       "avg_watch_s": 10.5,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.3
     },
     {
@@ -690,7 +714,7 @@
       "ig_reels_avg_watch_time": 7788,
       "ig_reels_video_view_total_time": 1596715,
       "avg_watch_s": 7.8,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.3
     },
     {
@@ -710,8 +734,8 @@
       "ig_reels_avg_watch_time": 5728,
       "ig_reels_video_view_total_time": 876437,
       "avg_watch_s": 5.7,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 1
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 0.9
     },
     {
       "id": "18197797759390364",
@@ -730,7 +754,7 @@
       "ig_reels_avg_watch_time": 7020,
       "ig_reels_video_view_total_time": 1158417,
       "avg_watch_s": 7,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -750,7 +774,7 @@
       "ig_reels_avg_watch_time": 5853,
       "ig_reels_video_view_total_time": 889666,
       "avg_watch_s": 5.9,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -770,8 +794,8 @@
       "ig_reels_avg_watch_time": 8025,
       "ig_reels_video_view_total_time": 1476776,
       "avg_watch_s": 8,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 1.2
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 1.1
     },
     {
       "id": "18077463689743550",
@@ -790,7 +814,7 @@
       "ig_reels_avg_watch_time": 8381,
       "ig_reels_video_view_total_time": 1324341,
       "avg_watch_s": 8.4,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -810,8 +834,8 @@
       "ig_reels_avg_watch_time": 5303,
       "ig_reels_video_view_total_time": 784946,
       "avg_watch_s": 5.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 1
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 0.9
     },
     {
       "id": "18430411963146115",
@@ -830,7 +854,7 @@
       "ig_reels_avg_watch_time": 3972,
       "ig_reels_video_view_total_time": 619743,
       "avg_watch_s": 4,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -850,7 +874,7 @@
       "ig_reels_avg_watch_time": 6620,
       "ig_reels_video_view_total_time": 999764,
       "avg_watch_s": 6.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -870,7 +894,7 @@
       "ig_reels_avg_watch_time": 5237,
       "ig_reels_video_view_total_time": 748945,
       "avg_watch_s": 5.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -890,7 +914,7 @@
       "ig_reels_avg_watch_time": 6231,
       "ig_reels_video_view_total_time": 791396,
       "avg_watch_s": 6.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -910,7 +934,7 @@
       "ig_reels_avg_watch_time": 6398,
       "ig_reels_video_view_total_time": 870203,
       "avg_watch_s": 6.4,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -930,7 +954,7 @@
       "ig_reels_avg_watch_time": 5550,
       "ig_reels_video_view_total_time": 827062,
       "avg_watch_s": 5.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -950,7 +974,7 @@
       "ig_reels_avg_watch_time": 2956,
       "ig_reels_video_view_total_time": 357789,
       "avg_watch_s": 3,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.7
     },
     {
@@ -970,7 +994,7 @@
       "ig_reels_avg_watch_time": 6562,
       "ig_reels_video_view_total_time": 780996,
       "avg_watch_s": 6.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.7
     },
     {
@@ -990,7 +1014,7 @@
       "ig_reels_avg_watch_time": 5105,
       "ig_reels_video_view_total_time": 617800,
       "avg_watch_s": 5.1,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.7
     },
     {
@@ -1010,7 +1034,7 @@
       "ig_reels_avg_watch_time": 5904,
       "ig_reels_video_view_total_time": 832597,
       "avg_watch_s": 5.9,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1030,8 +1054,8 @@
       "ig_reels_avg_watch_time": 9338,
       "ig_reels_video_view_total_time": 1260643,
       "avg_watch_s": 9.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 0.9
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 0.8
     },
     {
       "id": "18152958484568170",
@@ -1050,8 +1074,8 @@
       "ig_reels_avg_watch_time": 4586,
       "ig_reels_video_view_total_time": 577847,
       "avg_watch_s": 4.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 0.8
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 0.7
     },
     {
       "id": "18121722916942655",
@@ -1070,7 +1094,7 @@
       "ig_reels_avg_watch_time": 5024,
       "ig_reels_video_view_total_time": 834049,
       "avg_watch_s": 5,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -1090,7 +1114,7 @@
       "ig_reels_avg_watch_time": 5650,
       "ig_reels_video_view_total_time": 757123,
       "avg_watch_s": 5.7,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1110,7 +1134,7 @@
       "ig_reels_avg_watch_time": 6344,
       "ig_reels_video_view_total_time": 761381,
       "avg_watch_s": 6.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.7
     },
     {
@@ -1130,7 +1154,7 @@
       "ig_reels_avg_watch_time": 4513,
       "ig_reels_video_view_total_time": 559657,
       "avg_watch_s": 4.5,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.7
     },
     {
@@ -1150,7 +1174,7 @@
       "ig_reels_avg_watch_time": 4126,
       "ig_reels_video_view_total_time": 313579,
       "avg_watch_s": 4.1,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.5
     },
     {
@@ -1170,7 +1194,7 @@
       "ig_reels_avg_watch_time": 7017,
       "ig_reels_video_view_total_time": 947296,
       "avg_watch_s": 7,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1190,7 +1214,7 @@
       "ig_reels_avg_watch_time": 4009,
       "ig_reels_video_view_total_time": 501214,
       "avg_watch_s": 4,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1210,7 +1234,7 @@
       "ig_reels_avg_watch_time": 5177,
       "ig_reels_video_view_total_time": 683458,
       "avg_watch_s": 5.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1230,7 +1254,7 @@
       "ig_reels_avg_watch_time": 4286,
       "ig_reels_video_view_total_time": 574447,
       "avg_watch_s": 4.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1250,7 +1274,7 @@
       "ig_reels_avg_watch_time": 3541,
       "ig_reels_video_view_total_time": 442709,
       "avg_watch_s": 3.5,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1270,7 +1294,7 @@
       "ig_reels_avg_watch_time": 3967,
       "ig_reels_video_view_total_time": 488022,
       "avg_watch_s": 4,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.7
     },
     {
@@ -1290,7 +1314,7 @@
       "ig_reels_avg_watch_time": 5325,
       "ig_reels_video_view_total_time": 660371,
       "avg_watch_s": 5.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1310,7 +1334,7 @@
       "ig_reels_avg_watch_time": 4508,
       "ig_reels_video_view_total_time": 667191,
       "avg_watch_s": 4.5,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1330,7 +1354,7 @@
       "ig_reels_avg_watch_time": 4850,
       "ig_reels_video_view_total_time": 805210,
       "avg_watch_s": 4.9,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -1350,7 +1374,7 @@
       "ig_reels_avg_watch_time": 3216,
       "ig_reels_video_view_total_time": 434194,
       "avg_watch_s": 3.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1370,7 +1394,7 @@
       "ig_reels_avg_watch_time": 5341,
       "ig_reels_video_view_total_time": 106836,
       "avg_watch_s": 5.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.1
     },
     {
@@ -1390,7 +1414,7 @@
       "ig_reels_avg_watch_time": 5167,
       "ig_reels_video_view_total_time": 682109,
       "avg_watch_s": 5.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1410,7 +1434,7 @@
       "ig_reels_avg_watch_time": 4297,
       "ig_reels_video_view_total_time": 558705,
       "avg_watch_s": 4.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1430,7 +1454,7 @@
       "ig_reels_avg_watch_time": 5131,
       "ig_reels_video_view_total_time": 810794,
       "avg_watch_s": 5.1,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -1450,7 +1474,7 @@
       "ig_reels_avg_watch_time": 4098,
       "ig_reels_video_view_total_time": 565582,
       "avg_watch_s": 4.1,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1470,7 +1494,7 @@
       "ig_reels_avg_watch_time": 5579,
       "ig_reels_video_view_total_time": 836924,
       "avg_watch_s": 5.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1490,7 +1514,7 @@
       "ig_reels_avg_watch_time": 6764,
       "ig_reels_video_view_total_time": 987687,
       "avg_watch_s": 6.8,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1510,7 +1534,7 @@
       "ig_reels_avg_watch_time": 6138,
       "ig_reels_video_view_total_time": 914573,
       "avg_watch_s": 6.1,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1530,7 +1554,7 @@
       "ig_reels_avg_watch_time": 8337,
       "ig_reels_video_view_total_time": 1325697,
       "avg_watch_s": 8.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -1550,7 +1574,7 @@
       "ig_reels_avg_watch_time": 4163,
       "ig_reels_video_view_total_time": 616266,
       "avg_watch_s": 4.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1570,7 +1594,7 @@
       "ig_reels_avg_watch_time": 4762,
       "ig_reels_video_view_total_time": 580991,
       "avg_watch_s": 4.8,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1590,8 +1614,8 @@
       "ig_reels_avg_watch_time": 9024,
       "ig_reels_video_view_total_time": 5162072,
       "avg_watch_s": 9,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 4
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 3.9
     },
     {
       "id": "17871811794649329",
@@ -1610,7 +1634,7 @@
       "ig_reels_avg_watch_time": 6260,
       "ig_reels_video_view_total_time": 1026735,
       "avg_watch_s": 6.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -1630,7 +1654,7 @@
       "ig_reels_avg_watch_time": 3627,
       "ig_reels_video_view_total_time": 504191,
       "avg_watch_s": 3.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1650,8 +1674,8 @@
       "ig_reels_avg_watch_time": 5907,
       "ig_reels_video_view_total_time": 1937589,
       "avg_watch_s": 5.9,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 2.1
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 2
     },
     {
       "id": "18032700128900043",
@@ -1670,7 +1694,7 @@
       "ig_reels_avg_watch_time": 4228,
       "ig_reels_video_view_total_time": 553889,
       "avg_watch_s": 4.2,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1690,7 +1714,7 @@
       "ig_reels_avg_watch_time": 3386,
       "ig_reels_video_view_total_time": 443643,
       "avg_watch_s": 3.4,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1710,7 +1734,7 @@
       "ig_reels_avg_watch_time": 4347,
       "ig_reels_video_view_total_time": 547796,
       "avg_watch_s": 4.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1730,7 +1754,7 @@
       "ig_reels_avg_watch_time": 6876,
       "ig_reels_video_view_total_time": 893908,
       "avg_watch_s": 6.9,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1750,7 +1774,7 @@
       "ig_reels_avg_watch_time": 10095,
       "ig_reels_video_view_total_time": 2049430,
       "avg_watch_s": 10.1,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.5
     },
     {
@@ -1770,8 +1794,8 @@
       "ig_reels_avg_watch_time": 5323,
       "ig_reels_video_view_total_time": 825089,
       "avg_watch_s": 5.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 1
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 0.9
     },
     {
       "id": "17974889514136645",
@@ -1790,7 +1814,7 @@
       "ig_reels_avg_watch_time": 4435,
       "ig_reels_video_view_total_time": 652005,
       "avg_watch_s": 4.4,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -1810,7 +1834,7 @@
       "ig_reels_avg_watch_time": 4034,
       "ig_reels_video_view_total_time": 609214,
       "avg_watch_s": 4,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1830,7 +1854,7 @@
       "ig_reels_avg_watch_time": 3358,
       "ig_reels_video_view_total_time": 463527,
       "avg_watch_s": 3.4,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -1850,7 +1874,7 @@
       "ig_reels_avg_watch_time": 5983,
       "ig_reels_video_view_total_time": 927449,
       "avg_watch_s": 6,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -1870,7 +1894,7 @@
       "ig_reels_avg_watch_time": 5720,
       "ig_reels_video_view_total_time": 795174,
       "avg_watch_s": 5.7,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1890,8 +1914,8 @@
       "ig_reels_avg_watch_time": 11090,
       "ig_reels_video_view_total_time": 8894188,
       "avg_watch_s": 11.1,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 6.1
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 6
     },
     {
       "id": "17906353752578897",
@@ -1910,7 +1934,7 @@
       "ig_reels_avg_watch_time": 3642,
       "ig_reels_video_view_total_time": 513604,
       "avg_watch_s": 3.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1930,7 +1954,7 @@
       "ig_reels_avg_watch_time": 5585,
       "ig_reels_video_view_total_time": 1776146,
       "avg_watch_s": 5.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.9
     },
     {
@@ -1950,7 +1974,7 @@
       "ig_reels_avg_watch_time": 4421,
       "ig_reels_video_view_total_time": 698574,
       "avg_watch_s": 4.4,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1970,7 +1994,7 @@
       "ig_reels_avg_watch_time": 3524,
       "ig_reels_video_view_total_time": 486322,
       "avg_watch_s": 3.5,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -1990,8 +2014,8 @@
       "ig_reels_avg_watch_time": 11318,
       "ig_reels_video_view_total_time": 14577969,
       "avg_watch_s": 11.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 9.2
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 9
     },
     {
       "id": "18136745029636958",
@@ -2010,7 +2034,7 @@
       "ig_reels_avg_watch_time": 4795,
       "ig_reels_video_view_total_time": 705007,
       "avg_watch_s": 4.8,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -2030,7 +2054,7 @@
       "ig_reels_avg_watch_time": 4707,
       "ig_reels_video_view_total_time": 804915,
       "avg_watch_s": 4.7,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -2050,7 +2074,7 @@
       "ig_reels_avg_watch_time": 4706,
       "ig_reels_video_view_total_time": 625968,
       "avg_watch_s": 4.7,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -2070,7 +2094,7 @@
       "ig_reels_avg_watch_time": 5091,
       "ig_reels_video_view_total_time": 763689,
       "avg_watch_s": 5.1,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -2089,7 +2113,7 @@
       "total_interactions": 14,
       "follows": 1,
       "profile_visits": 4,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -2109,7 +2133,7 @@
       "ig_reels_avg_watch_time": 4315,
       "ig_reels_video_view_total_time": 617167,
       "avg_watch_s": 4.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.9
     },
     {
@@ -2129,7 +2153,7 @@
       "ig_reels_avg_watch_time": 5037,
       "ig_reels_video_view_total_time": 841209,
       "avg_watch_s": 5,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -2149,7 +2173,7 @@
       "ig_reels_avg_watch_time": 4764,
       "ig_reels_video_view_total_time": 895673,
       "avg_watch_s": 4.8,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1.1
     },
     {
@@ -2169,7 +2193,7 @@
       "ig_reels_avg_watch_time": 4643,
       "ig_reels_video_view_total_time": 789436,
       "avg_watch_s": 4.6,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -2189,8 +2213,8 @@
       "ig_reels_avg_watch_time": 3920,
       "ig_reels_video_view_total_time": 505764,
       "avg_watch_s": 3.9,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 0.8
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 0.7
     },
     {
       "id": "17915052852531828",
@@ -2209,7 +2233,7 @@
       "ig_reels_avg_watch_time": 4080,
       "ig_reels_video_view_total_time": 591654,
       "avg_watch_s": 4.1,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 0.8
     },
     {
@@ -2229,7 +2253,7 @@
       "ig_reels_avg_watch_time": 6474,
       "ig_reels_video_view_total_time": 3366790,
       "avg_watch_s": 6.5,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 3.3
     },
     {
@@ -2249,7 +2273,7 @@
       "ig_reels_avg_watch_time": 3730,
       "ig_reels_video_view_total_time": 600564,
       "avg_watch_s": 3.7,
-      "as_of": "2026-11-30T12:24:21.889Z",
+      "as_of": "2026-12-01T19:57:47.878Z",
       "outlier": 1
     },
     {
@@ -2269,8 +2293,8 @@
       "ig_reels_avg_watch_time": 6300,
       "ig_reels_video_view_total_time": 2268232,
       "avg_watch_s": 6.3,
-      "as_of": "2026-11-30T12:24:21.889Z",
-      "outlier": 2.3
+      "as_of": "2026-12-01T19:57:47.878Z",
+      "outlier": 2.2
     }
   ]
 }
