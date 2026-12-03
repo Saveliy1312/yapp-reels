@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01T19:57:47.878Z",
+  "updated_at": "2026-12-03T01:07:12.148Z",
   "username": "we_yapp",
-  "followers_count": 85,
+  "followers_count": 86,
   "median_views": {
-    "reel": 187,
-    "carousel": 178,
+    "reel": 185.5,
+    "carousel": 179,
     "post": null
   },
   "followers": [
@@ -215,6 +215,10 @@
     {
       "date": "2026-12-01",
       "count": 85
+    },
+    {
+      "date": "2026-12-03",
+      "count": 86
     }
   ],
   "posts": [
@@ -225,18 +229,18 @@
       "at": "2026-12-01T06:00:00+0000",
       "permalink": "https://www.instagram.com/reel/DgZO-dINa2u/",
       "title": "Ресепшен",
-      "views": 236,
-      "reach": 211,
-      "saved": 2,
+      "views": 254,
+      "reach": 228,
+      "saved": 3,
       "shares": 0,
-      "likes": 4,
+      "likes": 6,
       "comments": 0,
-      "total_interactions": 6,
-      "ig_reels_avg_watch_time": 9020,
-      "ig_reels_video_view_total_time": 1885215,
-      "avg_watch_s": 9,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 1.3
+      "total_interactions": 9,
+      "ig_reels_avg_watch_time": 8901,
+      "ig_reels_video_view_total_time": 2011818,
+      "avg_watch_s": 8.9,
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 1.4
     },
     {
       "id": "17949598653361532",
@@ -245,17 +249,17 @@
       "at": "2026-11-30T06:00:00+0000",
       "permalink": "https://www.instagram.com/reel/DgWqOMhhKdP/",
       "title": "HR: Let’s continue in English",
-      "views": 166,
-      "reach": 155,
+      "views": 167,
+      "reach": 156,
       "saved": 0,
       "shares": 0,
       "likes": 7,
       "comments": 0,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 5870,
-      "ig_reels_video_view_total_time": 915776,
-      "avg_watch_s": 5.9,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "ig_reels_avg_watch_time": 5839,
+      "ig_reels_video_view_total_time": 916843,
+      "avg_watch_s": 5.8,
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -265,17 +269,17 @@
       "at": "2026-11-29T09:30:01+0000",
       "permalink": "https://www.instagram.com/reel/DgUdgdFpjCC/",
       "title": "Мама за дверью",
-      "views": 373,
+      "views": 374,
       "reach": 298,
       "saved": 1,
       "shares": 0,
       "likes": 14,
       "comments": 0,
       "total_interactions": 15,
-      "ig_reels_avg_watch_time": 12762,
-      "ig_reels_video_view_total_time": 3803283,
-      "avg_watch_s": 12.8,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "ig_reels_avg_watch_time": 12737,
+      "ig_reels_video_view_total_time": 3808484,
+      "avg_watch_s": 12.7,
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 2
     },
     {
@@ -295,7 +299,7 @@
       "ig_reels_avg_watch_time": 11031,
       "ig_reels_video_view_total_time": 1555444,
       "avg_watch_s": 11,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -305,17 +309,17 @@
       "at": "2026-11-27T16:30:00+0000",
       "permalink": "https://www.instagram.com/reel/DgQDy7_ypBy/",
       "title": "GTA VI: Майами, 20:00",
-      "views": 230,
-      "reach": 199,
+      "views": 231,
+      "reach": 200,
       "saved": 0,
       "shares": 0,
       "likes": 7,
       "comments": 0,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 6607,
-      "ig_reels_video_view_total_time": 1341224,
+      "ig_reels_avg_watch_time": 6581,
+      "ig_reels_video_view_total_time": 1342662,
       "avg_watch_s": 6.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.2
     },
     {
@@ -335,7 +339,7 @@
       "ig_reels_avg_watch_time": 11120,
       "ig_reels_video_view_total_time": 1968316,
       "avg_watch_s": 11.1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.1
     },
     {
@@ -355,7 +359,7 @@
       "ig_reels_avg_watch_time": 8688,
       "ig_reels_video_view_total_time": 1450900,
       "avg_watch_s": 8.7,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.4
     },
     {
@@ -375,7 +379,7 @@
       "ig_reels_avg_watch_time": 6133,
       "ig_reels_video_view_total_time": 1195973,
       "avg_watch_s": 6.1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.1
     },
     {
@@ -395,7 +399,7 @@
       "ig_reels_avg_watch_time": 9989,
       "ig_reels_video_view_total_time": 1748154,
       "avg_watch_s": 10,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.1
     },
     {
@@ -415,7 +419,7 @@
       "ig_reels_avg_watch_time": 4643,
       "ig_reels_video_view_total_time": 914813,
       "avg_watch_s": 4.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.3
     },
     {
@@ -426,7 +430,7 @@
       "permalink": "https://www.instagram.com/reel/Df6VbpqFW47/",
       "title": "My hobby is reading",
       "views": 200,
-      "reach": 156,
+      "reach": 157,
       "saved": 0,
       "shares": 0,
       "likes": 10,
@@ -435,7 +439,7 @@
       "ig_reels_avg_watch_time": 9503,
       "ig_reels_video_view_total_time": 1539636,
       "avg_watch_s": 9.5,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.1
     },
     {
@@ -445,18 +449,18 @@
       "at": "2026-11-05T12:03:50+0000",
       "permalink": "https://www.instagram.com/reel/DfW_IuwinWd/",
       "title": "нишевый способ найти друзей в 26-м году >> созвониться на английском с незнакомым человеком в Yapp",
-      "views": 658,
+      "views": 660,
       "reach": 446,
       "saved": 6,
       "shares": 15,
       "likes": 18,
       "comments": 0,
       "total_interactions": 39,
-      "ig_reels_avg_watch_time": 7903,
-      "ig_reels_video_view_total_time": 3944063,
+      "ig_reels_avg_watch_time": 7884,
+      "ig_reels_video_view_total_time": 3949907,
       "avg_watch_s": 7.9,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 3.5
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 3.6
     },
     {
       "id": "17954735781292362",
@@ -465,8 +469,8 @@
       "at": "2026-11-02T10:00:20+0000",
       "permalink": "https://www.instagram.com/p/DfPCuacFZXK/",
       "title": "Fabric - не фабрика, а decade - не декада.",
-      "views": 178,
-      "reach": 63,
+      "views": 179,
+      "reach": 64,
       "saved": 0,
       "shares": 0,
       "likes": 11,
@@ -474,7 +478,7 @@
       "total_interactions": 11,
       "follows": 0,
       "profile_visits": 1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -484,18 +488,18 @@
       "at": "2026-11-02T07:18:15+0000",
       "permalink": "https://www.instagram.com/reel/DfOwDSjiYb5/",
       "title": "норм или стрём: версия свидания с иностранцем",
-      "views": 887,
-      "reach": 669,
+      "views": 889,
+      "reach": 671,
       "saved": 0,
       "shares": 24,
-      "likes": 19,
+      "likes": 18,
       "comments": 0,
-      "total_interactions": 43,
-      "ig_reels_avg_watch_time": 10465,
-      "ig_reels_video_view_total_time": 7629273,
-      "avg_watch_s": 10.5,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 4.7
+      "total_interactions": 42,
+      "ig_reels_avg_watch_time": 10448,
+      "ig_reels_video_view_total_time": 7637622,
+      "avg_watch_s": 10.4,
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 4.8
     },
     {
       "id": "18092128280242310",
@@ -504,17 +508,17 @@
       "at": "2026-11-01T09:34:42+0000",
       "permalink": "https://www.instagram.com/reel/DfMa4GwCH_o/",
       "title": "одно английское слово на всех и у каждого оно выглядит по-своему",
-      "views": 932,
+      "views": 933,
       "reach": 631,
       "saved": 7,
       "shares": 15,
       "likes": 31,
       "comments": 5,
       "total_interactions": 61,
-      "ig_reels_avg_watch_time": 9191,
-      "ig_reels_video_view_total_time": 6342053,
+      "ig_reels_avg_watch_time": 9181,
+      "ig_reels_video_view_total_time": 6344570,
       "avg_watch_s": 9.2,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 5
     },
     {
@@ -524,18 +528,18 @@
       "at": "2026-10-31T08:10:48+0000",
       "permalink": "https://www.instagram.com/reel/DfJsgQcCCZI/",
       "title": "где искать подруг после 20, когда новые люди сами уже не появляются",
-      "views": 737,
+      "views": 738,
       "reach": 486,
       "saved": 1,
       "shares": 23,
       "likes": 23,
       "comments": 8,
       "total_interactions": 56,
-      "ig_reels_avg_watch_time": 10580,
-      "ig_reels_video_view_total_time": 6020386,
+      "ig_reels_avg_watch_time": 10567,
+      "ig_reels_video_view_total_time": 6023471,
       "avg_watch_s": 10.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 3.9
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 4
     },
     {
       "id": "18106473578631589",
@@ -544,18 +548,18 @@
       "at": "2026-10-30T09:00:45+0000",
       "permalink": "https://www.instagram.com/reel/DfHNCojC6GK/",
       "title": "Отправляй тому, кто в разговоре надеется не на свои знания, а на переводчик",
-      "views": 420,
-      "reach": 268,
+      "views": 421,
+      "reach": 269,
       "saved": 0,
       "shares": 3,
-      "likes": 29,
+      "likes": 28,
       "comments": 7,
-      "total_interactions": 42,
-      "ig_reels_avg_watch_time": 10460,
-      "ig_reels_video_view_total_time": 3284738,
-      "avg_watch_s": 10.5,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 2.2
+      "total_interactions": 41,
+      "ig_reels_avg_watch_time": 10430,
+      "ig_reels_video_view_total_time": 3285727,
+      "avg_watch_s": 10.4,
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 2.3
     },
     {
       "id": "18148819456493922",
@@ -564,18 +568,18 @@
       "at": "2026-10-29T05:56:41+0000",
       "permalink": "https://www.instagram.com/reel/DfETcf8iWkK/",
       "title": "464 дня кормила сову 🦉 А потом её просто спросили, как прошёл день.",
-      "views": 2069,
+      "views": 2072,
       "reach": 1637,
       "saved": 8,
       "shares": 27,
-      "likes": 56,
+      "likes": 55,
       "comments": 5,
-      "total_interactions": 101,
-      "ig_reels_avg_watch_time": 12562,
-      "ig_reels_video_view_total_time": 21845668,
+      "total_interactions": 100,
+      "ig_reels_avg_watch_time": 12557,
+      "ig_reels_video_view_total_time": 21875937,
       "avg_watch_s": 12.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 11.1
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 11.2
     },
     {
       "id": "18128697568852586",
@@ -584,18 +588,18 @@
       "at": "2026-10-28T05:56:04+0000",
       "permalink": "https://www.instagram.com/reel/DfBuuAGCYQG/",
       "title": "Отправь тому, кто тоже объясняет дорогу руками",
-      "views": 939,
-      "reach": 627,
+      "views": 941,
+      "reach": 628,
       "saved": 6,
       "shares": 23,
-      "likes": 38,
+      "likes": 37,
       "comments": 6,
-      "total_interactions": 76,
-      "ig_reels_avg_watch_time": 10765,
-      "ig_reels_video_view_total_time": 7535804,
+      "total_interactions": 75,
+      "ig_reels_avg_watch_time": 10757,
+      "ig_reels_video_view_total_time": 7551869,
       "avg_watch_s": 10.8,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 5
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 5.1
     },
     {
       "id": "18113683745127752",
@@ -604,18 +608,18 @@
       "at": "2026-10-27T05:56:24+0000",
       "permalink": "https://www.instagram.com/reel/De_I5uHCOIw/",
       "title": "Отправь однокласснику, с которым 10 лет учили английский 🎒",
-      "views": 2200,
-      "reach": 1528,
+      "views": 2203,
+      "reach": 1531,
       "saved": 9,
       "shares": 42,
-      "likes": 73,
+      "likes": 72,
       "comments": 21,
-      "total_interactions": 151,
-      "ig_reels_avg_watch_time": 13214,
-      "ig_reels_video_view_total_time": 22239751,
+      "total_interactions": 150,
+      "ig_reels_avg_watch_time": 13195,
+      "ig_reels_video_view_total_time": 22247596,
       "avg_watch_s": 13.2,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 11.8
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 11.9
     },
     {
       "id": "18107460023628632",
@@ -624,17 +628,17 @@
       "at": "2026-10-22T17:30:01+0000",
       "permalink": "https://www.instagram.com/reel/DezeMThArgb/",
       "title": "Самое страшное слово в английском",
-      "views": 373,
+      "views": 374,
       "reach": 241,
       "saved": 0,
       "shares": 0,
       "likes": 7,
       "comments": 0,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 8060,
-      "ig_reels_video_view_total_time": 2095840,
-      "avg_watch_s": 8.1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "ig_reels_avg_watch_time": 8031,
+      "ig_reels_video_view_total_time": 2096311,
+      "avg_watch_s": 8,
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 2
     },
     {
@@ -654,7 +658,7 @@
       "ig_reels_avg_watch_time": 6170,
       "ig_reels_video_view_total_time": 1234064,
       "avg_watch_s": 6.2,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.3
     },
     {
@@ -674,7 +678,7 @@
       "ig_reels_avg_watch_time": 9590,
       "ig_reels_video_view_total_time": 1688009,
       "avg_watch_s": 9.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.1
     },
     {
@@ -694,7 +698,7 @@
       "ig_reels_avg_watch_time": 10464,
       "ig_reels_video_view_total_time": 2113751,
       "avg_watch_s": 10.5,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.3
     },
     {
@@ -714,7 +718,7 @@
       "ig_reels_avg_watch_time": 7788,
       "ig_reels_video_view_total_time": 1596715,
       "avg_watch_s": 7.8,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.3
     },
     {
@@ -724,18 +728,18 @@
       "at": "2026-10-20T11:00:01+0000",
       "permalink": "https://www.instagram.com/reel/Detn8P6lJLX/",
       "title": "Комплименты по-английски",
-      "views": 176,
-      "reach": 146,
+      "views": 177,
+      "reach": 147,
       "saved": 2,
       "shares": 3,
       "likes": 9,
       "comments": 1,
       "total_interactions": 15,
-      "ig_reels_avg_watch_time": 5728,
-      "ig_reels_video_view_total_time": 876437,
+      "ig_reels_avg_watch_time": 5730,
+      "ig_reels_video_view_total_time": 882485,
       "avg_watch_s": 5.7,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 0.9
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 1
     },
     {
       "id": "18197797759390364",
@@ -754,7 +758,7 @@
       "ig_reels_avg_watch_time": 7020,
       "ig_reels_video_view_total_time": 1158417,
       "avg_watch_s": 7,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -774,7 +778,7 @@
       "ig_reels_avg_watch_time": 5853,
       "ig_reels_video_view_total_time": 889666,
       "avg_watch_s": 5.9,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -794,7 +798,7 @@
       "ig_reels_avg_watch_time": 8025,
       "ig_reels_video_view_total_time": 1476776,
       "avg_watch_s": 8,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.1
     },
     {
@@ -814,7 +818,7 @@
       "ig_reels_avg_watch_time": 8381,
       "ig_reels_video_view_total_time": 1324341,
       "avg_watch_s": 8.4,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -834,7 +838,7 @@
       "ig_reels_avg_watch_time": 5303,
       "ig_reels_video_view_total_time": 784946,
       "avg_watch_s": 5.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -854,7 +858,7 @@
       "ig_reels_avg_watch_time": 3972,
       "ig_reels_video_view_total_time": 619743,
       "avg_watch_s": 4,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -874,7 +878,7 @@
       "ig_reels_avg_watch_time": 6620,
       "ig_reels_video_view_total_time": 999764,
       "avg_watch_s": 6.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -894,7 +898,7 @@
       "ig_reels_avg_watch_time": 5237,
       "ig_reels_video_view_total_time": 748945,
       "avg_watch_s": 5.2,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -914,7 +918,7 @@
       "ig_reels_avg_watch_time": 6231,
       "ig_reels_video_view_total_time": 791396,
       "avg_watch_s": 6.2,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -934,7 +938,7 @@
       "ig_reels_avg_watch_time": 6398,
       "ig_reels_video_view_total_time": 870203,
       "avg_watch_s": 6.4,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -954,7 +958,7 @@
       "ig_reels_avg_watch_time": 5550,
       "ig_reels_video_view_total_time": 827062,
       "avg_watch_s": 5.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -974,7 +978,7 @@
       "ig_reels_avg_watch_time": 2956,
       "ig_reels_video_view_total_time": 357789,
       "avg_watch_s": 3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.7
     },
     {
@@ -994,7 +998,7 @@
       "ig_reels_avg_watch_time": 6562,
       "ig_reels_video_view_total_time": 780996,
       "avg_watch_s": 6.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.7
     },
     {
@@ -1014,7 +1018,7 @@
       "ig_reels_avg_watch_time": 5105,
       "ig_reels_video_view_total_time": 617800,
       "avg_watch_s": 5.1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.7
     },
     {
@@ -1034,7 +1038,7 @@
       "ig_reels_avg_watch_time": 5904,
       "ig_reels_video_view_total_time": 832597,
       "avg_watch_s": 5.9,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1054,7 +1058,7 @@
       "ig_reels_avg_watch_time": 9338,
       "ig_reels_video_view_total_time": 1260643,
       "avg_watch_s": 9.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1074,7 +1078,7 @@
       "ig_reels_avg_watch_time": 4586,
       "ig_reels_video_view_total_time": 577847,
       "avg_watch_s": 4.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.7
     },
     {
@@ -1094,7 +1098,7 @@
       "ig_reels_avg_watch_time": 5024,
       "ig_reels_video_view_total_time": 834049,
       "avg_watch_s": 5,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -1114,7 +1118,7 @@
       "ig_reels_avg_watch_time": 5650,
       "ig_reels_video_view_total_time": 757123,
       "avg_watch_s": 5.7,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1134,7 +1138,7 @@
       "ig_reels_avg_watch_time": 6344,
       "ig_reels_video_view_total_time": 761381,
       "avg_watch_s": 6.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.7
     },
     {
@@ -1154,7 +1158,7 @@
       "ig_reels_avg_watch_time": 4513,
       "ig_reels_video_view_total_time": 559657,
       "avg_watch_s": 4.5,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.7
     },
     {
@@ -1174,7 +1178,7 @@
       "ig_reels_avg_watch_time": 4126,
       "ig_reels_video_view_total_time": 313579,
       "avg_watch_s": 4.1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.5
     },
     {
@@ -1194,7 +1198,7 @@
       "ig_reels_avg_watch_time": 7017,
       "ig_reels_video_view_total_time": 947296,
       "avg_watch_s": 7,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1214,7 +1218,7 @@
       "ig_reels_avg_watch_time": 4009,
       "ig_reels_video_view_total_time": 501214,
       "avg_watch_s": 4,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1234,7 +1238,7 @@
       "ig_reels_avg_watch_time": 5177,
       "ig_reels_video_view_total_time": 683458,
       "avg_watch_s": 5.2,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1254,7 +1258,7 @@
       "ig_reels_avg_watch_time": 4286,
       "ig_reels_video_view_total_time": 574447,
       "avg_watch_s": 4.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1274,7 +1278,7 @@
       "ig_reels_avg_watch_time": 3541,
       "ig_reels_video_view_total_time": 442709,
       "avg_watch_s": 3.5,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1294,7 +1298,7 @@
       "ig_reels_avg_watch_time": 3967,
       "ig_reels_video_view_total_time": 488022,
       "avg_watch_s": 4,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.7
     },
     {
@@ -1314,7 +1318,7 @@
       "ig_reels_avg_watch_time": 5325,
       "ig_reels_video_view_total_time": 660371,
       "avg_watch_s": 5.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1334,7 +1338,7 @@
       "ig_reels_avg_watch_time": 4508,
       "ig_reels_video_view_total_time": 667191,
       "avg_watch_s": 4.5,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1354,7 +1358,7 @@
       "ig_reels_avg_watch_time": 4850,
       "ig_reels_video_view_total_time": 805210,
       "avg_watch_s": 4.9,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -1374,7 +1378,7 @@
       "ig_reels_avg_watch_time": 3216,
       "ig_reels_video_view_total_time": 434194,
       "avg_watch_s": 3.2,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1394,7 +1398,7 @@
       "ig_reels_avg_watch_time": 5341,
       "ig_reels_video_view_total_time": 106836,
       "avg_watch_s": 5.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.1
     },
     {
@@ -1414,7 +1418,7 @@
       "ig_reels_avg_watch_time": 5167,
       "ig_reels_video_view_total_time": 682109,
       "avg_watch_s": 5.2,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1434,7 +1438,7 @@
       "ig_reels_avg_watch_time": 4297,
       "ig_reels_video_view_total_time": 558705,
       "avg_watch_s": 4.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1454,7 +1458,7 @@
       "ig_reels_avg_watch_time": 5131,
       "ig_reels_video_view_total_time": 810794,
       "avg_watch_s": 5.1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -1474,7 +1478,7 @@
       "ig_reels_avg_watch_time": 4098,
       "ig_reels_video_view_total_time": 565582,
       "avg_watch_s": 4.1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1494,7 +1498,7 @@
       "ig_reels_avg_watch_time": 5579,
       "ig_reels_video_view_total_time": 836924,
       "avg_watch_s": 5.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1514,7 +1518,7 @@
       "ig_reels_avg_watch_time": 6764,
       "ig_reels_video_view_total_time": 987687,
       "avg_watch_s": 6.8,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1534,7 +1538,7 @@
       "ig_reels_avg_watch_time": 6138,
       "ig_reels_video_view_total_time": 914573,
       "avg_watch_s": 6.1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1554,7 +1558,7 @@
       "ig_reels_avg_watch_time": 8337,
       "ig_reels_video_view_total_time": 1325697,
       "avg_watch_s": 8.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -1574,7 +1578,7 @@
       "ig_reels_avg_watch_time": 4163,
       "ig_reels_video_view_total_time": 616266,
       "avg_watch_s": 4.2,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1594,7 +1598,7 @@
       "ig_reels_avg_watch_time": 4762,
       "ig_reels_video_view_total_time": 580991,
       "avg_watch_s": 4.8,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1604,18 +1608,18 @@
       "at": "2026-10-10T08:17:15+0000",
       "permalink": "https://www.instagram.com/reel/DeTogE6inCn/",
       "title": "Понимаешь английский, а сказать не можешь?",
-      "views": 730,
-      "reach": 473,
+      "views": 733,
+      "reach": 474,
       "saved": 0,
       "shares": 11,
-      "likes": 40,
+      "likes": 39,
       "comments": 5,
-      "total_interactions": 60,
-      "ig_reels_avg_watch_time": 9024,
-      "ig_reels_video_view_total_time": 5162072,
+      "total_interactions": 59,
+      "ig_reels_avg_watch_time": 9045,
+      "ig_reels_video_view_total_time": 5191911,
       "avg_watch_s": 9,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 3.9
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 4
     },
     {
       "id": "17871811794649329",
@@ -1634,7 +1638,7 @@
       "ig_reels_avg_watch_time": 6260,
       "ig_reels_video_view_total_time": 1026735,
       "avg_watch_s": 6.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -1654,7 +1658,7 @@
       "ig_reels_avg_watch_time": 3627,
       "ig_reels_video_view_total_time": 504191,
       "avg_watch_s": 3.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1674,8 +1678,8 @@
       "ig_reels_avg_watch_time": 5907,
       "ig_reels_video_view_total_time": 1937589,
       "avg_watch_s": 5.9,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 2
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 2.1
     },
     {
       "id": "18032700128900043",
@@ -1694,7 +1698,7 @@
       "ig_reels_avg_watch_time": 4228,
       "ig_reels_video_view_total_time": 553889,
       "avg_watch_s": 4.2,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1714,7 +1718,7 @@
       "ig_reels_avg_watch_time": 3386,
       "ig_reels_video_view_total_time": 443643,
       "avg_watch_s": 3.4,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1734,7 +1738,7 @@
       "ig_reels_avg_watch_time": 4347,
       "ig_reels_video_view_total_time": 547796,
       "avg_watch_s": 4.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1754,7 +1758,7 @@
       "ig_reels_avg_watch_time": 6876,
       "ig_reels_video_view_total_time": 893908,
       "avg_watch_s": 6.9,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1764,17 +1768,17 @@
       "at": "2026-10-09T07:18:49+0000",
       "permalink": "https://www.instagram.com/reel/DeQ9BrUCWaW/",
       "title": "Начинаем с нуля и будем честно показывать каждый шаг: что получилось и где ошиблись. Хотим, чтобы английский был про живой разговор, а не про упражнения в тетради.",
-      "views": 281,
+      "views": 282,
       "reach": 176,
       "saved": 0,
       "shares": 13,
       "likes": 27,
       "comments": 0,
       "total_interactions": 41,
-      "ig_reels_avg_watch_time": 10095,
-      "ig_reels_video_view_total_time": 2049430,
+      "ig_reels_avg_watch_time": 10060,
+      "ig_reels_video_view_total_time": 2052386,
       "avg_watch_s": 10.1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.5
     },
     {
@@ -1794,7 +1798,7 @@
       "ig_reels_avg_watch_time": 5323,
       "ig_reels_video_view_total_time": 825089,
       "avg_watch_s": 5.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1814,7 +1818,7 @@
       "ig_reels_avg_watch_time": 4435,
       "ig_reels_video_view_total_time": 652005,
       "avg_watch_s": 4.4,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -1834,7 +1838,7 @@
       "ig_reels_avg_watch_time": 4034,
       "ig_reels_video_view_total_time": 609214,
       "avg_watch_s": 4,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1854,7 +1858,7 @@
       "ig_reels_avg_watch_time": 3358,
       "ig_reels_video_view_total_time": 463527,
       "avg_watch_s": 3.4,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -1874,7 +1878,7 @@
       "ig_reels_avg_watch_time": 5983,
       "ig_reels_video_view_total_time": 927449,
       "avg_watch_s": 6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -1894,7 +1898,7 @@
       "ig_reels_avg_watch_time": 5720,
       "ig_reels_video_view_total_time": 795174,
       "avg_watch_s": 5.7,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1908,13 +1912,13 @@
       "reach": 601,
       "saved": 2,
       "shares": 29,
-      "likes": 62,
+      "likes": 61,
       "comments": 10,
-      "total_interactions": 110,
+      "total_interactions": 109,
       "ig_reels_avg_watch_time": 11090,
       "ig_reels_video_view_total_time": 8894188,
       "avg_watch_s": 11.1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 6
     },
     {
@@ -1934,7 +1938,7 @@
       "ig_reels_avg_watch_time": 3642,
       "ig_reels_video_view_total_time": 513604,
       "avg_watch_s": 3.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1954,7 +1958,7 @@
       "ig_reels_avg_watch_time": 5585,
       "ig_reels_video_view_total_time": 1776146,
       "avg_watch_s": 5.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.9
     },
     {
@@ -1974,7 +1978,7 @@
       "ig_reels_avg_watch_time": 4421,
       "ig_reels_video_view_total_time": 698574,
       "avg_watch_s": 4.4,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -1994,7 +1998,7 @@
       "ig_reels_avg_watch_time": 3524,
       "ig_reels_video_view_total_time": 486322,
       "avg_watch_s": 3.5,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -2004,18 +2008,18 @@
       "at": "2026-10-07T07:03:26+0000",
       "permalink": "https://www.instagram.com/reel/DeLxY2RirlW/",
       "title": "2 часа английского в неделю, и почти ни минуты, чтобы на нём говорить 🤐",
-      "views": 1691,
-      "reach": 1061,
+      "views": 1693,
+      "reach": 1064,
       "saved": 3,
       "shares": 26,
       "likes": 56,
       "comments": 10,
       "total_interactions": 102,
-      "ig_reels_avg_watch_time": 11318,
-      "ig_reels_video_view_total_time": 14577969,
+      "ig_reels_avg_watch_time": 11307,
+      "ig_reels_video_view_total_time": 14586362,
       "avg_watch_s": 11.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 9
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 9.1
     },
     {
       "id": "18136745029636958",
@@ -2034,7 +2038,7 @@
       "ig_reels_avg_watch_time": 4795,
       "ig_reels_video_view_total_time": 705007,
       "avg_watch_s": 4.8,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -2054,7 +2058,7 @@
       "ig_reels_avg_watch_time": 4707,
       "ig_reels_video_view_total_time": 804915,
       "avg_watch_s": 4.7,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -2074,7 +2078,7 @@
       "ig_reels_avg_watch_time": 4706,
       "ig_reels_video_view_total_time": 625968,
       "avg_watch_s": 4.7,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -2094,7 +2098,7 @@
       "ig_reels_avg_watch_time": 5091,
       "ig_reels_video_view_total_time": 763689,
       "avg_watch_s": 5.1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -2113,7 +2117,7 @@
       "total_interactions": 14,
       "follows": 1,
       "profile_visits": 4,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -2133,7 +2137,7 @@
       "ig_reels_avg_watch_time": 4315,
       "ig_reels_video_view_total_time": 617167,
       "avg_watch_s": 4.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.9
     },
     {
@@ -2153,7 +2157,7 @@
       "ig_reels_avg_watch_time": 5037,
       "ig_reels_video_view_total_time": 841209,
       "avg_watch_s": 5,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -2173,7 +2177,7 @@
       "ig_reels_avg_watch_time": 4764,
       "ig_reels_video_view_total_time": 895673,
       "avg_watch_s": 4.8,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1.1
     },
     {
@@ -2193,7 +2197,7 @@
       "ig_reels_avg_watch_time": 4643,
       "ig_reels_video_view_total_time": 789436,
       "avg_watch_s": 4.6,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -2213,8 +2217,8 @@
       "ig_reels_avg_watch_time": 3920,
       "ig_reels_video_view_total_time": 505764,
       "avg_watch_s": 3.9,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 0.7
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 0.8
     },
     {
       "id": "17915052852531828",
@@ -2233,7 +2237,7 @@
       "ig_reels_avg_watch_time": 4080,
       "ig_reels_video_view_total_time": 591654,
       "avg_watch_s": 4.1,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 0.8
     },
     {
@@ -2253,7 +2257,7 @@
       "ig_reels_avg_watch_time": 6474,
       "ig_reels_video_view_total_time": 3366790,
       "avg_watch_s": 6.5,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 3.3
     },
     {
@@ -2273,7 +2277,7 @@
       "ig_reels_avg_watch_time": 3730,
       "ig_reels_video_view_total_time": 600564,
       "avg_watch_s": 3.7,
-      "as_of": "2026-12-01T19:57:47.878Z",
+      "as_of": "2026-12-03T01:07:12.148Z",
       "outlier": 1
     },
     {
@@ -2293,8 +2297,8 @@
       "ig_reels_avg_watch_time": 6300,
       "ig_reels_video_view_total_time": 2268232,
       "avg_watch_s": 6.3,
-      "as_of": "2026-12-01T19:57:47.878Z",
-      "outlier": 2.2
+      "as_of": "2026-12-03T01:07:12.148Z",
+      "outlier": 2.3
     }
   ]
 }
